@@ -1,7 +1,27 @@
 {
-  "updated_at": "2026-12-08T18:44:30.357536+08:00",
-  "count": 18,
+  "updated_at": "2026-12-09T05:46:44.152552+08:00",
+  "count": 21,
   "topics": [
+    {
+      "id": "cb192bb5c675",
+      "title": "“闲鱼”“转转”卖个人闲置品要缴税？国家税务总局：赔本卖的不用缴税 赚了钱的才需要自行申报纳税",
+      "summary": "“闲鱼”“转转”卖个人闲置品要缴税？国家税务总局：赔本卖的不用缴税 赚了钱的才需要自行申报纳税",
+      "source": "B站",
+      "platform_class": "platform-bilibili",
+      "author": "闪电新闻",
+      "url": "http://www.bilibili.com/video/av117731663879546",
+      "time": "2026-12-05 11:54",
+      "heat": 73669,
+      "discussions": "2678",
+      "tags": [
+        "税务",
+        "纳税",
+        "申报"
+      ],
+      "isHot": true,
+      "detail": "<p>“闲鱼”“转转”卖个人闲置品要缴税？国家税务总局：赔本卖的不用缴税 赚了钱的才需要自行申报纳税</p>",
+      "published_at": "2026-12-05T11:54:16+08:00"
+    },
     {
       "id": "2cedf9968acb",
       "title": "财华国际 ACCA F6 税务 备考视频网课",
@@ -21,6 +41,24 @@
       "published_at": "2020-02-10T00:21:32+08:00"
     },
     {
+      "id": "d2aa942603f1",
+      "title": "四川一税务窗口被指业务不熟、人员缺位，群众反映耽误办事",
+      "summary": "11月24日，四川一税务窗口被指业务不熟，人员缺位，群众反映耽误办事。税务局回应：离岗事出有因，并非故意脱岗。（来源：新京报）",
+      "source": "B站",
+      "platform_class": "platform-bilibili",
+      "author": "搜狐新闻",
+      "url": "http://www.bilibili.com/video/av117674738715307",
+      "time": "2026-11-25 10:38",
+      "heat": 1736,
+      "discussions": "14",
+      "tags": [
+        "税务"
+      ],
+      "isHot": true,
+      "detail": "<p>11月24日，四川一税务窗口被指业务不熟，人员缺位，群众反映耽误办事。税务局回应：离岗事出有因，并非故意脱岗。（来源：新京报）</p>",
+      "published_at": "2026-11-25T10:38:00+08:00"
+    },
+    {
       "id": "d654684c611c",
       "title": "国家税务总局电子税务局",
       "summary": "We're sorry but 国家税务总局电子税务局 doesn't work properly without JavaScript enabled. Please enable it to continue.",
@@ -28,15 +66,15 @@
       "platform_class": "platform-official",
       "author": "国家税务总局",
       "url": "https://etax.zhejiang.chinatax.gov.cn:8443/",
-      "time": "2026-12-08 18:44",
+      "time": "2026-12-09 05:46",
       "heat": 1350,
       "discussions": "67",
       "tags": [
         "税务"
       ],
-      "isHot": true,
+      "isHot": false,
       "detail": "<p>We're sorry but 国家税务总局电子税务局 doesn't work properly without JavaScript enabled. Please enable it to continue.</p>",
-      "published_at": "2026-12-08T18:44:30.357536+08:00"
+      "published_at": "2026-12-09T05:46:44.152552+08:00"
     },
     {
       "id": "ebf13070d723",
@@ -45,96 +83,114 @@
       "source": "国家税务总局",
       "platform_class": "platform-official",
       "author": "国家税务总局",
-      "url": "https://www.chinatax.gov.cn/",
-      "time": "2026-12-08 18:44",
+      "url": "http://www.chinatax.gov.cn/",
+      "time": "2026-12-09 05:46",
       "heat": 1350,
       "discussions": "67",
       "tags": [
         "税务"
       ],
-      "isHot": true,
+      "isHot": false,
       "detail": "<p>胡静林在安徽调研税务工作时强调 深入学习贯彻党的二十届五中全会精神 持之以恒把税务系统全面从严治党引向深入 国家税务总局召开党委理论学习中心组学习（扩大）会议 专题学习研讨党的二十届五中全会精神 全国税务系统司局级主要领导干部学习贯彻党的二十届五中全会精神专题研讨班在京 ...</p>",
-      "published_at": "2026-12-08T18:44:30.357536+08:00"
+      "published_at": "2026-12-09T05:46:44.152552+08:00"
     },
     {
-      "id": "654624cf28e8",
-      "title": "国家税务总局浙江省税务局",
-      "summary": "国家税务总局浙江省税务局官方网站，提供最新税收政策、便捷的网上办税服务和专业的纳税咨询。",
+      "id": "97ab14695a8a",
+      "title": "国家税务总局江苏省电子税务局",
+      "summary": "政策法规通知公告 重大税收违法案件公告 信用级别A级公告 欠税公告",
       "source": "国家税务总局",
       "platform_class": "platform-official",
       "author": "国家税务总局",
-      "url": "https://zhejiang.chinatax.gov.cn/",
-      "time": "2026-12-08 18:44",
+      "url": "https://etax.jiangsu.chinatax.gov.cn/jx/index.html",
+      "time": "2026-12-09 05:46",
       "heat": 1350,
       "discussions": "67",
       "tags": [
         "税收",
+        "税务"
+      ],
+      "isHot": false,
+      "detail": "<p>政策法规通知公告 重大税收违法案件公告 信用级别A级公告 欠税公告</p>",
+      "published_at": "2026-12-09T05:46:44.152552+08:00"
+    },
+    {
+      "id": "5c499bf90072",
+      "title": "国家税务总局吉林省税务局",
+      "summary": "12-01 国家税务总局关于发布《增值税及附加税费申报表》及有关征管事项的公告 11-25 国家税务总局吉林省税务局关于发布《吉林省2010-2025年度房地产开发项目土地增值税清算四项开发成本单位面积扣除金额标准》的公告 11-25 国家税务总局吉林省税务局关于土地增值税核定征收有关事项的公告 11-25 ...",
+      "source": "国家税务总局",
+      "platform_class": "platform-official",
+      "author": "国家税务总局",
+      "url": "http://jilin.chinatax.gov.cn/",
+      "time": "2026-12-09 05:46",
+      "heat": 1350,
+      "discussions": "67",
+      "tags": [
+        "税务",
+        "增值税",
+        "征管"
+      ],
+      "isHot": false,
+      "detail": "<p>12-01 国家税务总局关于发布《增值税及附加税费申报表》及有关征管事项的公告 11-25 国家税务总局吉林省税务局关于发布《吉林省2010-2025年度房地产开发项目土地增值税清算四项开发成本单位面积扣除金额标准》的公告 11-25 国家税务总局吉林省税务局关于土地增值税核定征收有关事项的公告 11-25 ...</p>",
+      "published_at": "2026-12-09T05:46:44.152552+08:00"
+    },
+    {
+      "id": "1a91b4a30a05",
+      "title": "国家税务总局内蒙古自治区税务局",
+      "summary": "国家税务总局兴安盟税务局第二稽查局依法查处涉税中介内蒙古同舟会计服务有限公司偷税案件 11-27",
+      "source": "国家税务总局",
+      "platform_class": "platform-official",
+      "author": "国家税务总局",
+      "url": "https://neimenggu.chinatax.gov.cn/",
+      "time": "2026-12-09 05:46",
+      "heat": 1350,
+      "discussions": "67",
+      "tags": [
+        "税务",
+        "会计",
+        "稽查"
+      ],
+      "isHot": false,
+      "detail": "<p>国家税务总局兴安盟税务局第二稽查局依法查处涉税中介内蒙古同舟会计服务有限公司偷税案件 11-27</p>",
+      "published_at": "2026-12-09T05:46:44.152552+08:00"
+    },
+    {
+      "id": "c84cd40c7be2",
+      "title": "国家税务总局四川省税务局",
+      "summary": "12-02 “春风”过处 实事生根 11-27 合规申报全流程 精准辅导不断线 税务总局探索构建合规申报辅导新机制 11-23 双向代理背后的“节税”生意——揭秘成都桔子云财税咨询有限公司帮助代理企业虚列成本造成少缴税款案件 11-23 国家税务总局成都市税务局第二稽查局依法查处涉税中介成都桔子云财税 ...",
+      "source": "国家税务总局",
+      "platform_class": "platform-official",
+      "author": "国家税务总局",
+      "url": "https://sichuan.chinatax.gov.cn/",
+      "time": "2026-12-09 05:46",
+      "heat": 1350,
+      "discussions": "67",
+      "tags": [
+        "税务",
+        "财税",
+        "稽查"
+      ],
+      "isHot": false,
+      "detail": "<p>12-02 “春风”过处 实事生根 11-27 合规申报全流程 精准辅导不断线 税务总局探索构建合规申报辅导新机制 11-23 双向代理背后的“节税”生意——揭秘成都桔子云财税咨询有限公司帮助代理企业虚列成本造成少缴税款案件 11-23 国家税务总局成都市税务局第二稽查局依法查处涉税中介成都桔子云财税 ...</p>",
+      "published_at": "2026-12-09T05:46:44.152552+08:00"
+    },
+    {
+      "id": "ee1882fd71d8",
+      "title": "国家税务总局江西省税务局",
+      "summary": "2026-11-24 中国税务报：服务“上云端” 体验再焕新 2026-11-23 中国税务报：江西税务局长走进省委党校讲税课 2026-11-18 中国税务报：法治公平稳预期 合规经营赢主动 2026-11-17 中国税务报图片：向村民宣传医保缴费政策及线上缴费方式 2026-11-16 中国税务报：钟定安：把“纳税人满意”写进工作流程 2026-11 ...",
+      "source": "国家税务总局",
+      "platform_class": "platform-official",
+      "author": "国家税务总局",
+      "url": "https://jiangxi.chinatax.gov.cn/",
+      "time": "2026-12-09 05:46",
+      "heat": 1350,
+      "discussions": "67",
+      "tags": [
         "税务",
         "纳税"
       ],
       "isHot": false,
-      "detail": "<p>国家税务总局浙江省税务局官方网站，提供最新税收政策、便捷的网上办税服务和专业的纳税咨询。</p>",
-      "published_at": "2026-12-08T18:44:30.357536+08:00"
-    },
-    {
-      "id": "ce992d93d85a",
-      "title": "自然人电子税务局",
-      "summary": "暂免征收个人所得税的所得有哪些？ 2026-09-02 自然人通过“反向开票”销售报废产品是否需要预缴个人所得税及办理所得税汇算清缴？ 2026-06-26 单位用职工福利费为个人购买汽车、住房、电子计算机等，缴纳个人所得税吗？ 2026-01-22 支持居民换购住房个人所得税政策是如何规定的？ 2026-01-15 纳税人 ...",
-      "source": "国家税务总局",
-      "platform_class": "platform-official",
-      "author": "国家税务总局",
-      "url": "http://www.etax.chinatax.gov.cn/",
-      "time": "2026-12-08 18:44",
-      "heat": 1350,
-      "discussions": "67",
-      "tags": [
-        "税务",
-        "纳税",
-        "所得税"
-      ],
-      "isHot": false,
-      "detail": "<p>暂免征收个人所得税的所得有哪些？ 2026-09-02 自然人通过“反向开票”销售报废产品是否需要预缴个人所得税及办理所得税汇算清缴？ 2026-06-26 单位用职工福利费为个人购买汽车、住房、电子计算机等，缴纳个人所得税吗？ 2026-01-22 支持居民换购住房个人所得税政策是如何规定的？ 2026-01-15 纳税人 ...</p>",
-      "published_at": "2026-12-08T18:44:30.357536+08:00"
-    },
-    {
-      "id": "ab60948573b4",
-      "title": "网上办税 - 国家税务总局12366纳税服务平台",
-      "summary": "国家税务总局网上办税平台，提供便捷的税务办理服务，包括纳税申报、发票查验等功能。",
-      "source": "国家税务总局",
-      "platform_class": "platform-official",
-      "author": "国家税务总局",
-      "url": "https://12366.chinatax.gov.cn/bsfw/onlinetaxation/main",
-      "time": "2026-12-08 18:44",
-      "heat": 1350,
-      "discussions": "67",
-      "tags": [
-        "税务",
-        "纳税",
-        "发票"
-      ],
-      "isHot": false,
-      "detail": "<p>国家税务总局网上办税平台，提供便捷的税务办理服务，包括纳税申报、发票查验等功能。</p>",
-      "published_at": "2026-12-08T18:44:30.357536+08:00"
-    },
-    {
-      "id": "7072542cfa88",
-      "title": "国家税务总局税费服务平台",
-      "summary": "国家税务总局12366纳税服务平台，提供纳税咨询、政策解读、办税指南等综合服务，帮助纳税人高效便捷地完成涉税事项。",
-      "source": "国家税务总局",
-      "platform_class": "platform-official",
-      "author": "国家税务总局",
-      "url": "https://12366.chinatax.gov.cn/",
-      "time": "2026-12-08 18:44",
-      "heat": 1350,
-      "discussions": "67",
-      "tags": [
-        "税务",
-        "纳税",
-        "办税"
-      ],
-      "isHot": false,
-      "detail": "<p>国家税务总局12366纳税服务平台，提供纳税咨询、政策解读、办税指南等综合服务，帮助纳税人高效便捷地完成涉税事项。</p>",
-      "published_at": "2026-12-08T18:44:30.357536+08:00"
+      "detail": "<p>2026-11-24 中国税务报：服务“上云端” 体验再焕新 2026-11-23 中国税务报：江西税务局长走进省委党校讲税课 2026-11-18 中国税务报：法治公平稳预期 合规经营赢主动 2026-11-17 中国税务报图片：向村民宣传医保缴费政策及线上缴费方式 2026-11-16 中国税务报：钟定安：把“纳税人满意”写进工作流程 2026-11 ...</p>",
+      "published_at": "2026-12-09T05:46:44.152552+08:00"
     },
     {
       "id": "1ecc1733dd02",
@@ -163,30 +219,12 @@
       "author": "眼_界",
       "url": "http://www.bilibili.com/video/av117734734044795",
       "time": "2026-12-06 05:00",
-      "heat": 1045,
-      "discussions": "4",
+      "heat": 1042,
+      "discussions": "3",
       "tags": [],
       "isHot": false,
       "detail": "<p>整理 12 月 6 日全天时事动态，精选 24 条资讯，帮你了解当天各类热点信息</p>",
       "published_at": "2026-12-06T05:00:00+08:00"
-    },
-    {
-      "id": "f949a1007b5e",
-      "title": "税收大课堂，推荐18岁以下观看",
-      "summary": "税收大课堂，推荐18岁以下观看",
-      "source": "B站",
-      "platform_class": "platform-bilibili",
-      "author": "狼道大狮",
-      "url": "http://www.bilibili.com/video/av926150539",
-      "time": "2020-06-29 01:33",
-      "heat": 1376,
-      "discussions": "0",
-      "tags": [
-        "税收"
-      ],
-      "isHot": false,
-      "detail": "<p>税收大课堂，推荐18岁以下观看</p>",
-      "published_at": "2020-06-29T01:33:57+08:00"
     },
     {
       "id": "725c16183f51",
@@ -233,7 +271,7 @@
       "author": "懂点税",
       "url": "http://www.bilibili.com/video/av117240359820561",
       "time": "2026-09-09 18:50",
-      "heat": 634,
+      "heat": 635,
       "discussions": "18",
       "tags": [
         "税收",
@@ -243,45 +281,6 @@
       "isHot": false,
       "detail": "<p>盘点近期税收新规①地方附加税；②非应税交易；③上市公司限售股；④外籍个人股息红利；⑤代扣代缴自然人增值税；⑥完善商品住房现房销售；⑦对电池产品分步征收消费税；⑧征管法修订草案地方地方附加税地方附加税附加税</p>",
       "published_at": "2026-09-09T18:50:00+08:00"
-    },
-    {
-      "id": "368d2d01fedb",
-      "title": "总分公司汇总缴纳企业所得税备案及分公司汇算清缴申报办法#企业所得税 #总分公司 #合并报表 #税务小知识",
-      "summary": "-",
-      "source": "B站",
-      "platform_class": "platform-bilibili",
-      "author": "喀什润物会计培训",
-      "url": "http://www.bilibili.com/video/av114342984944495",
-      "time": "2025-04-16 00:49",
-      "heat": 322,
-      "discussions": "1",
-      "tags": [
-        "税务",
-        "所得税",
-        "申报"
-      ],
-      "isHot": false,
-      "detail": "<p>-</p>",
-      "published_at": "2025-04-16T00:49:05+08:00"
-    },
-    {
-      "id": "09725d138be3",
-      "title": "如何进行税务报道？#泰达 #财税 #知识分享",
-      "summary": "如何进行税务报道？#泰达 #财税 #知识分享",
-      "source": "B站",
-      "platform_class": "platform-bilibili",
-      "author": "泰达财税小知识",
-      "url": "http://www.bilibili.com/video/av225706581",
-      "time": "2023-03-09 12:55",
-      "heat": 193,
-      "discussions": "0",
-      "tags": [
-        "税务",
-        "财税"
-      ],
-      "isHot": false,
-      "detail": "<p>如何进行税务报道？#泰达 #财税 #知识分享</p>",
-      "published_at": "2023-03-09T12:55:00+08:00"
     },
     {
       "id": "9df5ec635217",
@@ -330,14 +329,66 @@
       "author": "小晒说事",
       "url": "http://www.bilibili.com/video/av117749078629955",
       "time": "2026-12-08 13:40",
-      "heat": 11,
-      "discussions": "0",
+      "heat": 43,
+      "discussions": "1",
       "tags": [
         "税务"
       ],
       "isHot": false,
       "detail": "<p>-</p>",
       "published_at": "2026-12-08T13:40:34+08:00"
+    },
+    {
+      "id": "8b55daeeb939",
+      "title": "2026年税务师成绩何时公布？等待空窗期你还可以做这件事儿！",
+      "summary": "免费领取初级&amp;中级&amp;注会&amp;税务师知识点总结/学习计划/章节习题/跨考对比等备考资料大全，快戳链接详细了解一下吧👉https://www.bilibili.com/opus/942027976066727976",
+      "source": "B站",
+      "platform_class": "platform-bilibili",
+      "author": "东奥教育",
+      "url": "http://www.bilibili.com/video/av117709450779318",
+      "time": "2026-12-01 17:00",
+      "heat": 38,
+      "discussions": "0",
+      "tags": [
+        "税务"
+      ],
+      "isHot": false,
+      "detail": "<p>免费领取初级&amp;中级&amp;注会&amp;税务师知识点总结/学习计划/章节习题/跨考对比等备考资料大全，快戳链接详细了解一下吧👉https://www.bilibili.com/opus/942027976066727976</p>",
+      "published_at": "2026-12-01T17:00:00+08:00"
+    },
+    {
+      "id": "a187abc28e7b",
+      "title": "【加密资讯】BTC新闻动态",
+      "summary": "-",
+      "source": "B站",
+      "platform_class": "platform-bilibili",
+      "author": "帝宇VEL",
+      "url": "http://www.bilibili.com/video/av117750185855664",
+      "time": "2026-12-08 18:24",
+      "heat": 0,
+      "discussions": "0",
+      "tags": [],
+      "isHot": false,
+      "detail": "<p>-</p>",
+      "published_at": "2026-12-08T18:24:23+08:00"
+    },
+    {
+      "id": "b5e78787822d",
+      "title": "到晋中市税务局提交复议材料，态度好，效率高，点赞！",
+      "summary": "-",
+      "source": "B站",
+      "platform_class": "platform-bilibili",
+      "author": "税醒的正义",
+      "url": "http://www.bilibili.com/video/av117748608800939",
+      "time": "2026-12-08 11:43",
+      "heat": 0,
+      "discussions": "0",
+      "tags": [
+        "税务"
+      ],
+      "isHot": false,
+      "detail": "<p>-</p>",
+      "published_at": "2026-12-08T11:43:03+08:00"
     }
   ]
 }
