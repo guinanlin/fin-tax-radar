@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T07:37:41.632666+08:00",
+  "updated_at": "2026-12-08T18:44:30.357536+08:00",
   "count": 18,
   "topics": [
     {
@@ -11,7 +11,7 @@
       "author": "ACCA考试小助手",
       "url": "http://www.bilibili.com/video/av87849501",
       "time": "2020-02-10 00:21",
-      "heat": 3716,
+      "heat": 3717,
       "discussions": "29",
       "tags": [
         "税务"
@@ -21,6 +21,24 @@
       "published_at": "2020-02-10T00:21:32+08:00"
     },
     {
+      "id": "d654684c611c",
+      "title": "国家税务总局电子税务局",
+      "summary": "We're sorry but 国家税务总局电子税务局 doesn't work properly without JavaScript enabled. Please enable it to continue.",
+      "source": "国家税务总局",
+      "platform_class": "platform-official",
+      "author": "国家税务总局",
+      "url": "https://etax.zhejiang.chinatax.gov.cn:8443/",
+      "time": "2026-12-08 18:44",
+      "heat": 1350,
+      "discussions": "67",
+      "tags": [
+        "税务"
+      ],
+      "isHot": true,
+      "detail": "<p>We're sorry but 国家税务总局电子税务局 doesn't work properly without JavaScript enabled. Please enable it to continue.</p>",
+      "published_at": "2026-12-08T18:44:30.357536+08:00"
+    },
+    {
       "id": "ebf13070d723",
       "title": "国家税务总局",
       "summary": "胡静林在安徽调研税务工作时强调 深入学习贯彻党的二十届五中全会精神 持之以恒把税务系统全面从严治党引向深入 国家税务总局召开党委理论学习中心组学习（扩大）会议 专题学习研讨党的二十届五中全会精神 全国税务系统司局级主要领导干部学习贯彻党的二十届五中全会精神专题研讨班在京 ...",
@@ -28,7 +46,7 @@
       "platform_class": "platform-official",
       "author": "国家税务总局",
       "url": "https://www.chinatax.gov.cn/",
-      "time": "2026-12-08 07:37",
+      "time": "2026-12-08 18:44",
       "heat": 1350,
       "discussions": "67",
       "tags": [
@@ -36,7 +54,7 @@
       ],
       "isHot": true,
       "detail": "<p>胡静林在安徽调研税务工作时强调 深入学习贯彻党的二十届五中全会精神 持之以恒把税务系统全面从严治党引向深入 国家税务总局召开党委理论学习中心组学习（扩大）会议 专题学习研讨党的二十届五中全会精神 全国税务系统司局级主要领导干部学习贯彻党的二十届五中全会精神专题研讨班在京 ...</p>",
-      "published_at": "2026-12-08T07:37:41.632666+08:00"
+      "published_at": "2026-12-08T18:44:30.357536+08:00"
     },
     {
       "id": "654624cf28e8",
@@ -46,7 +64,7 @@
       "platform_class": "platform-official",
       "author": "国家税务总局",
       "url": "https://zhejiang.chinatax.gov.cn/",
-      "time": "2026-12-08 07:37",
+      "time": "2026-12-08 18:44",
       "heat": 1350,
       "discussions": "67",
       "tags": [
@@ -54,28 +72,9 @@
         "税务",
         "纳税"
       ],
-      "isHot": true,
-      "detail": "<p>国家税务总局浙江省税务局官方网站，提供最新税收政策、便捷的网上办税服务和专业的纳税咨询。</p>",
-      "published_at": "2026-12-08T07:37:41.632666+08:00"
-    },
-    {
-      "id": "d654684c611c",
-      "title": "国家税务总局电子税务局",
-      "summary": "国家税务总局电子税务局提供纳税服务、政策文件、新闻动态等内容，方便纳税人查询、办理相关事项。",
-      "source": "国家税务总局",
-      "platform_class": "platform-official",
-      "author": "国家税务总局",
-      "url": "https://etax.beijing.chinatax.gov.cn:8443/",
-      "time": "2026-12-08 07:37",
-      "heat": 1350,
-      "discussions": "67",
-      "tags": [
-        "税务",
-        "纳税"
-      ],
       "isHot": false,
-      "detail": "<p>国家税务总局电子税务局提供纳税服务、政策文件、新闻动态等内容，方便纳税人查询、办理相关事项。</p>",
-      "published_at": "2026-12-08T07:37:41.632666+08:00"
+      "detail": "<p>国家税务总局浙江省税务局官方网站，提供最新税收政策、便捷的网上办税服务和专业的纳税咨询。</p>",
+      "published_at": "2026-12-08T18:44:30.357536+08:00"
     },
     {
       "id": "ce992d93d85a",
@@ -85,7 +84,7 @@
       "platform_class": "platform-official",
       "author": "国家税务总局",
       "url": "http://www.etax.chinatax.gov.cn/",
-      "time": "2026-12-08 07:37",
+      "time": "2026-12-08 18:44",
       "heat": 1350,
       "discussions": "67",
       "tags": [
@@ -95,27 +94,7 @@
       ],
       "isHot": false,
       "detail": "<p>暂免征收个人所得税的所得有哪些？ 2026-09-02 自然人通过“反向开票”销售报废产品是否需要预缴个人所得税及办理所得税汇算清缴？ 2026-06-26 单位用职工福利费为个人购买汽车、住房、电子计算机等，缴纳个人所得税吗？ 2026-01-22 支持居民换购住房个人所得税政策是如何规定的？ 2026-01-15 纳税人 ...</p>",
-      "published_at": "2026-12-08T07:37:41.632666+08:00"
-    },
-    {
-      "id": "7072542cfa88",
-      "title": "国家税务总局税费服务平台",
-      "summary": "国家税务总局12366纳税服务平台，提供纳税咨询、政策解读、办税指南等综合服务，帮助纳税人高效便捷地完成涉税事项。",
-      "source": "国家税务总局",
-      "platform_class": "platform-official",
-      "author": "国家税务总局",
-      "url": "https://12366.chinatax.gov.cn/",
-      "time": "2026-12-08 07:37",
-      "heat": 1350,
-      "discussions": "67",
-      "tags": [
-        "税务",
-        "纳税",
-        "办税"
-      ],
-      "isHot": false,
-      "detail": "<p>国家税务总局12366纳税服务平台，提供纳税咨询、政策解读、办税指南等综合服务，帮助纳税人高效便捷地完成涉税事项。</p>",
-      "published_at": "2026-12-08T07:37:41.632666+08:00"
+      "published_at": "2026-12-08T18:44:30.357536+08:00"
     },
     {
       "id": "ab60948573b4",
@@ -125,7 +104,7 @@
       "platform_class": "platform-official",
       "author": "国家税务总局",
       "url": "https://12366.chinatax.gov.cn/bsfw/onlinetaxation/main",
-      "time": "2026-12-08 07:37",
+      "time": "2026-12-08 18:44",
       "heat": 1350,
       "discussions": "67",
       "tags": [
@@ -135,7 +114,27 @@
       ],
       "isHot": false,
       "detail": "<p>国家税务总局网上办税平台，提供便捷的税务办理服务，包括纳税申报、发票查验等功能。</p>",
-      "published_at": "2026-12-08T07:37:41.632666+08:00"
+      "published_at": "2026-12-08T18:44:30.357536+08:00"
+    },
+    {
+      "id": "7072542cfa88",
+      "title": "国家税务总局税费服务平台",
+      "summary": "国家税务总局12366纳税服务平台，提供纳税咨询、政策解读、办税指南等综合服务，帮助纳税人高效便捷地完成涉税事项。",
+      "source": "国家税务总局",
+      "platform_class": "platform-official",
+      "author": "国家税务总局",
+      "url": "https://12366.chinatax.gov.cn/",
+      "time": "2026-12-08 18:44",
+      "heat": 1350,
+      "discussions": "67",
+      "tags": [
+        "税务",
+        "纳税",
+        "办税"
+      ],
+      "isHot": false,
+      "detail": "<p>国家税务总局12366纳税服务平台，提供纳税咨询、政策解读、办税指南等综合服务，帮助纳税人高效便捷地完成涉税事项。</p>",
+      "published_at": "2026-12-08T18:44:30.357536+08:00"
     },
     {
       "id": "1ecc1733dd02",
@@ -164,7 +163,7 @@
       "author": "眼_界",
       "url": "http://www.bilibili.com/video/av117734734044795",
       "time": "2026-12-06 05:00",
-      "heat": 1040,
+      "heat": 1045,
       "discussions": "4",
       "tags": [],
       "isHot": false,
@@ -208,22 +207,22 @@
       "published_at": "2024-08-15T23:35:43+08:00"
     },
     {
-      "id": "b0d522d128ab",
-      "title": "静安税务 《税务很赞》",
-      "summary": "静安税务 《税务很赞》",
+      "id": "df8850f7fe2e",
+      "title": "青声说#永远跟党走，建功新时代#，看区税务局第一税务所青年罗群的演讲《党徽熠熠照我行》",
+      "summary": "青声说#永远跟党走，建功新时代#，看区税务局第一税务所青年罗群的演讲《党徽熠熠照我行》",
       "source": "B站",
       "platform_class": "platform-bilibili",
-      "author": "税团君小申",
-      "url": "http://www.bilibili.com/video/av24524366",
-      "time": "2018-06-11 18:00",
-      "heat": 848,
-      "discussions": "82",
+      "author": "青春普陀",
+      "url": "http://www.bilibili.com/video/av589676927",
+      "time": "2021-08-06 15:44",
+      "heat": 901,
+      "discussions": "0",
       "tags": [
         "税务"
       ],
       "isHot": false,
-      "detail": "<p>静安税务 《税务很赞》</p>",
-      "published_at": "2018-06-11T18:00:55+08:00"
+      "detail": "<p>青声说#永远跟党走，建功新时代#，看区税务局第一税务所青年罗群的演讲《党徽熠熠照我行》</p>",
+      "published_at": "2021-08-06T15:44:55+08:00"
     },
     {
       "id": "0a101bd28722",
@@ -323,22 +322,22 @@
       "published_at": "2025-12-03T18:53:14+08:00"
     },
     {
-      "id": "78f0ad0e80da",
-      "title": "《谷雨》11月5日晚央八播出，题材看着冷门 属于比较小众的税务涉案题材",
-      "summary": "《谷雨》11月5日晚央八播出，题材看着冷门 属于比较小众的税务涉案题材",
+      "id": "b82df9c9412f",
+      "title": "2亿用户卖旧物，纳入个税系统？税务局：亏本卖出，就不收税！",
+      "summary": "-",
       "source": "B站",
       "platform_class": "platform-bilibili",
-      "author": "泠风解影",
-      "url": "http://www.bilibili.com/video/av117745907729249",
-      "time": "2026-12-08 00:15",
-      "heat": 0,
+      "author": "小晒说事",
+      "url": "http://www.bilibili.com/video/av117749078629955",
+      "time": "2026-12-08 13:40",
+      "heat": 11,
       "discussions": "0",
       "tags": [
         "税务"
       ],
       "isHot": false,
-      "detail": "<p>《谷雨》11月5日晚央八播出，题材看着冷门 属于比较小众的税务涉案题材</p>",
-      "published_at": "2026-12-08T00:15:01+08:00"
+      "detail": "<p>-</p>",
+      "published_at": "2026-12-08T13:40:34+08:00"
     }
   ]
 }
