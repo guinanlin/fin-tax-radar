@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T21:46:43.727793+08:00",
+  "updated_at": "2026-12-15T15:22:24.351037+08:00",
   "count": 76,
   "topics": [
     {
@@ -11,7 +11,7 @@
       "author": "之了课堂",
       "url": "http://www.bilibili.com/video/av53836971",
       "time": "2019-05-28 10:03",
-      "heat": 4870803,
+      "heat": 4871209,
       "discussions": "9.9万",
       "tags": [
         "会计",
@@ -31,7 +31,7 @@
       "author": "对啊网",
       "url": "http://www.bilibili.com/video/av864742572",
       "time": "2023-02-20 16:25",
-      "heat": 367943,
+      "heat": 367964,
       "discussions": "1.4万",
       "tags": [
         "会计",
@@ -43,6 +43,64 @@
       "published_at": "2023-02-20T16:25:30+08:00"
     },
     {
+      "id": "080cceb74bef",
+      "title": "零基础读懂财务报表",
+      "summary": "零基础读懂财务报表",
+      "source": "B站",
+      "platform_class": "platform-bilibili",
+      "author": "账号已注销",
+      "url": "http://www.bilibili.com/video/av113769304820807",
+      "time": "2025-01-09 10:03",
+      "heat": 43701,
+      "discussions": "799",
+      "tags": [
+        "财务"
+      ],
+      "isHot": true,
+      "detail": "<p>零基础读懂财务报表</p>",
+      "published_at": "2025-01-09T10:03:00+08:00"
+    },
+    {
+      "id": "fd7b88fdbc7a",
+      "title": "【2026会计实操】金蝶（全集）做账、账务处理、报税、节税、报表、发票、财务软件实际操作、就业指导 出纳实操上岗",
+      "summary": "【2026会计实操】金蝶（全集）做账、账务处理、报税、节税、报表、发票、财务软件实际操作、就业指导 出纳实操上岗",
+      "source": "B站",
+      "platform_class": "platform-bilibili",
+      "author": "阅海学院",
+      "url": "http://www.bilibili.com/video/av116821332204099",
+      "time": "2026-06-27 17:26",
+      "heat": 39898,
+      "discussions": "302",
+      "tags": [
+        "会计",
+        "发票",
+        "财务"
+      ],
+      "isHot": false,
+      "detail": "<p>【2026会计实操】金蝶（全集）做账、账务处理、报税、节税、报表、发票、财务软件实际操作、就业指导 出纳实操上岗</p>",
+      "published_at": "2026-06-27T17:26:28+08:00"
+    },
+    {
+      "id": "992e7d8ecc06",
+      "title": "政府会计实务【国家级精品课】【已更新1080P】【西南财经大学】【全100讲】完结  会计类、财政类与公共管理类专业重要课程",
+      "summary": "参考资料：\n童光辉、周克清等，《政府会计》（第三版），中国人民大学出版社，2025。ISBN：9787300342917\n\n来源：西南财经大学\n主讲教师：周克清 童光辉 王积慧 孙琪敏\n本课程是会计类、财政类与公共管理类专业的重要课程，主要介绍《政府会计准则—基本准则》及后续各项准则，帮助学习者掌握政府会计处理相关实务技能。",
+      "source": "B站",
+      "platform_class": "platform-bilibili",
+      "author": "爱学习的小刚子",
+      "url": "http://www.bilibili.com/video/av114131524918726",
+      "time": "2025-03-09 16:33",
+      "heat": 27537,
+      "discussions": "32",
+      "tags": [
+        "财政",
+        "会计",
+        "实务"
+      ],
+      "isHot": false,
+      "detail": "<p>参考资料：\n童光辉、周克清等，《政府会计》（第三版），中国人民大学出版社，2025。ISBN：9787300342917\n\n来源：西南财经大学\n主讲教师：周克清 童光辉 王积慧 孙琪敏\n本课程是会计类、财政类与公共管理类专业的重要课程，主要介绍《政府会计准则—基本准则》及后续各项准则，帮助学习者掌握政府会计处理相关实务技能。</p>",
+      "published_at": "2025-03-09T16:33:07+08:00"
+    },
+    {
       "id": "80deccdc8e04",
       "title": "开公司，要交哪些税？",
       "summary": "开公司，要交哪些税？",
@@ -51,12 +109,31 @@
       "author": "小辉教你开公司",
       "url": "http://www.bilibili.com/video/av747946955",
       "time": "2023-11-03 11:00",
-      "heat": 26568,
+      "heat": 26571,
       "discussions": "250",
       "tags": [],
-      "isHot": true,
+      "isHot": false,
       "detail": "<p>开公司，要交哪些税？</p>",
       "published_at": "2023-11-03T11:00:00+08:00"
+    },
+    {
+      "id": "848024b56221",
+      "title": "SAP FI财务会计模块课程系列",
+      "summary": "全网最实用SAP FI模块课程系列",
+      "source": "B站",
+      "platform_class": "platform-bilibili",
+      "author": "ZTSAP干货铺",
+      "url": "http://www.bilibili.com/video/av249721167",
+      "time": "2021-08-09 23:44",
+      "heat": 23974,
+      "discussions": "833",
+      "tags": [
+        "会计",
+        "财务"
+      ],
+      "isHot": false,
+      "detail": "<p>全网最实用SAP FI模块课程系列</p>",
+      "published_at": "2021-08-09T23:44:00+08:00"
     },
     {
       "id": "fd8a08ad6de6",
@@ -67,7 +144,7 @@
       "author": "姗姗有元气",
       "url": "http://www.bilibili.com/video/av92116114",
       "time": "2020-02-28 05:15",
-      "heat": 21020,
+      "heat": 21029,
       "discussions": "1884",
       "tags": [
         "会计"
@@ -85,7 +162,7 @@
       "author": "努力的冰美式",
       "url": "http://www.bilibili.com/video/av243055235",
       "time": "2020-05-06 19:13",
-      "heat": 19774,
+      "heat": 19780,
       "discussions": "540",
       "tags": [
         "税收"
@@ -93,6 +170,25 @@
       "isHot": false,
       "detail": "<p>21天税收筹划</p>",
       "published_at": "2020-05-06T19:13:46+08:00"
+    },
+    {
+      "id": "8a5f2f5b5cdc",
+      "title": "会计大学生中财期末突击《中级财务会计》期末速通来了！看完稳过不挂科！",
+      "summary": "会计大学生中财期末突击《中级财务会计》期末速通来了！看完稳过不挂科！",
+      "source": "B站",
+      "platform_class": "platform-bilibili",
+      "author": "马勇老师讲会计",
+      "url": "http://www.bilibili.com/video/av116804101868224",
+      "time": "2026-06-24 20:00",
+      "heat": 19725,
+      "discussions": "247",
+      "tags": [
+        "会计",
+        "财务"
+      ],
+      "isHot": false,
+      "detail": "<p>会计大学生中财期末突击《中级财务会计》期末速通来了！看完稳过不挂科！</p>",
+      "published_at": "2026-06-24T20:00:00+08:00"
     },
     {
       "id": "1bb26f282d38",
@@ -103,7 +199,7 @@
       "author": "国学资源文化大本营",
       "url": "http://www.bilibili.com/video/av116502095267838",
       "time": "2026-05-02 08:24",
-      "heat": 16084,
+      "heat": 16115,
       "discussions": "134",
       "tags": [
         "会计",
@@ -112,44 +208,6 @@
       "isHot": false,
       "detail": "<p>2026零基础学会计/初级/会计实务/会计基础/会计实务/经济法基础/会计实操</p>",
       "published_at": "2026-05-02T08:24:09+08:00"
-    },
-    {
-      "id": "860c8016aaaa",
-      "title": "1、公司成立流程+会计工作流程",
-      "summary": "建议全屏原画质观看",
-      "source": "B站",
-      "platform_class": "platform-bilibili",
-      "author": "会计实操帆帆老师",
-      "url": "http://www.bilibili.com/video/av114228983764051",
-      "time": "2025-03-26 21:48",
-      "heat": 14698,
-      "discussions": "31",
-      "tags": [
-        "会计"
-      ],
-      "isHot": false,
-      "detail": "<p>建议全屏原画质观看</p>",
-      "published_at": "2025-03-26T21:48:44+08:00"
-    },
-    {
-      "id": "524109f2e764",
-      "title": "2027税务师-税务师考试-【财务与会计】【B站最全视频和讲义】【税务师笔试】",
-      "summary": "2027税务师-税务师考试-【财务与会计】【B站最全视频和讲义】【税务师笔试】",
-      "source": "B站",
-      "platform_class": "platform-bilibili",
-      "author": "财经类考试备考",
-      "url": "http://www.bilibili.com/video/av116735063625074",
-      "time": "2026-06-12 12:05",
-      "heat": 11897,
-      "discussions": "45",
-      "tags": [
-        "税务",
-        "会计",
-        "财务"
-      ],
-      "isHot": false,
-      "detail": "<p>2027税务师-税务师考试-【财务与会计】【B站最全视频和讲义】【税务师笔试】</p>",
-      "published_at": "2026-06-12T12:05:30+08:00"
     },
     {
       "id": "ab551bd2e949",
@@ -178,8 +236,8 @@
       "author": "Remilia蕾米",
       "url": "http://www.bilibili.com/video/av117074584148554",
       "time": "2026-08-11 11:12",
-      "heat": 8799,
-      "discussions": "105",
+      "heat": 8869,
+      "discussions": "109",
       "tags": [
         "会计",
         "做账"
@@ -197,7 +255,7 @@
       "author": "常青藤中英字幕课程",
       "url": "http://www.bilibili.com/video/av116479630513241",
       "time": "2026-04-29 12:00",
-      "heat": 7614,
+      "heat": 7619,
       "discussions": "30",
       "tags": [
         "会计",
@@ -216,7 +274,7 @@
       "author": "跟刘老师学会计实操",
       "url": "http://www.bilibili.com/video/av839689633",
       "time": "2020-09-28 14:44",
-      "heat": 7544,
+      "heat": 7545,
       "discussions": "62",
       "tags": [
         "税务",
@@ -228,24 +286,118 @@
       "published_at": "2020-09-28T14:44:08+08:00"
     },
     {
-      "id": "086292bb6a8f",
-      "title": "【2026老板必修】齐昊财务思维实战课｜民企老板十大财税痛点全解析｜看懂利润、税务、现金流与企业增长底层逻辑",
-      "summary": "【2026老板必修】齐昊财务思维实战课｜民企老板十大财税痛点全解析｜看懂利润、税务、现金流与企业增长底层逻辑",
+      "id": "7799cb4d8b92",
+      "title": "【对啊网】创业老板创始人必看财税课｜股权设计+融资之道｜企业注册流程指导｜老板必懂基础财务知识+财务视角看业务流程｜纳税申报+税收筹划+避坑指南｜",
+      "summary": "关注“对啊课堂” 微信公众号，下载配套讲义和习题，含考试重点、背诵口诀、学霸真题、考前密题。",
       "source": "B站",
       "platform_class": "platform-bilibili",
-      "author": "奋进学堂",
-      "url": "http://www.bilibili.com/video/av116555564191490",
-      "time": "2026-05-11 19:11",
-      "heat": 4365,
-      "discussions": "8",
+      "author": "对啊网",
+      "url": "http://www.bilibili.com/video/av303994299",
+      "time": "2022-10-12 16:18",
+      "heat": 6649,
+      "discussions": "51",
       "tags": [
-        "税务",
+        "税收",
         "财税",
+        "纳税"
+      ],
+      "isHot": false,
+      "detail": "<p>关注“对啊课堂” 微信公众号，下载配套讲义和习题，含考试重点、背诵口诀、学霸真题、考前密题。</p>",
+      "published_at": "2022-10-12T16:18:03+08:00"
+    },
+    {
+      "id": "f8526cf2a7ef",
+      "title": "【公司法务课程】企业合规与风险管控",
+      "summary": "【公司法务课程】企业合规与风险管控",
+      "source": "B站",
+      "platform_class": "platform-bilibili",
+      "author": "法卒",
+      "url": "http://www.bilibili.com/video/av371421073",
+      "time": "2020-07-26 10:14",
+      "heat": 6604,
+      "discussions": "67",
+      "tags": [
+        "合规"
+      ],
+      "isHot": false,
+      "detail": "<p>【公司法务课程】企业合规与风险管控</p>",
+      "published_at": "2020-07-26T10:14:38+08:00"
+    },
+    {
+      "id": "3f0b0a513a99",
+      "title": "【出纳干货】2026最新出纳人员实务操作全解（全套课程+资料）",
+      "summary": "【出纳干货】2026最新出纳人员实务操作全解（全套课程+资料）",
+      "source": "B站",
+      "platform_class": "platform-bilibili",
+      "author": "国学资源文化大本营",
+      "url": "http://www.bilibili.com/video/av116747579490671",
+      "time": "2026-06-14 16:54",
+      "heat": 5889,
+      "discussions": "41",
+      "tags": [
+        "实务"
+      ],
+      "isHot": false,
+      "detail": "<p>【出纳干货】2026最新出纳人员实务操作全解（全套课程+资料）</p>",
+      "published_at": "2026-06-14T16:54:22+08:00"
+    },
+    {
+      "id": "9493785ed85f",
+      "title": "【国内税法税观】真正讲透国内税收逻辑｜企业老板与财务必修课，全200讲",
+      "summary": "【国内税法税观】真正讲透国内税收逻辑｜企业老板与财务必修课，全200讲",
+      "source": "B站",
+      "platform_class": "platform-bilibili",
+      "author": "岳麓课堂",
+      "url": "http://www.bilibili.com/video/av116615257589569",
+      "time": "2026-05-22 08:08",
+      "heat": 5058,
+      "discussions": "48",
+      "tags": [
+        "税收",
+        "税法",
         "财务"
       ],
       "isHot": false,
-      "detail": "<p>【2026老板必修】齐昊财务思维实战课｜民企老板十大财税痛点全解析｜看懂利润、税务、现金流与企业增长底层逻辑</p>",
-      "published_at": "2026-05-11T19:11:13+08:00"
+      "detail": "<p>【国内税法税观】真正讲透国内税收逻辑｜企业老板与财务必修课，全200讲</p>",
+      "published_at": "2026-05-22T08:08:17+08:00"
+    },
+    {
+      "id": "8257b0b35fb4",
+      "title": "2025年新版电子税务局税务注销全流程",
+      "summary": "-",
+      "source": "B站",
+      "platform_class": "platform-bilibili",
+      "author": "晗妈会计",
+      "url": "http://www.bilibili.com/video/av114640730195595",
+      "time": "2025-06-07 14:50",
+      "heat": 4391,
+      "discussions": "151",
+      "tags": [
+        "税务"
+      ],
+      "isHot": false,
+      "detail": "<p>-</p>",
+      "published_at": "2025-06-07T14:50:23+08:00"
+    },
+    {
+      "id": "64a7254edc9a",
+      "title": "1人公司如何报税？没钱请会计，如何0成本创业，3分钟讲清楚",
+      "summary": "企业税务：\n\t1. 每季度：增值税零申报、企业所得税预缴零申报\n\t2. 每年5月31日前：完成企业所得税年报\n\t3. 每年7月1日前：完成工商年报、财务报表年报\n\n个人税务：\n\t1. 每月：个人所得税申报，每月25日前完成上月的个人所得税申报",
+      "source": "B站",
+      "platform_class": "platform-bilibili",
+      "author": "小辉哥编程",
+      "url": "http://www.bilibili.com/video/av116299007007675",
+      "time": "2026-03-27 11:30",
+      "heat": 4051,
+      "discussions": "91",
+      "tags": [
+        "税务",
+        "会计",
+        "增值税"
+      ],
+      "isHot": false,
+      "detail": "<p>企业税务：\n\t1. 每季度：增值税零申报、企业所得税预缴零申报\n\t2. 每年5月31日前：完成企业所得税年报\n\t3. 每年7月1日前：完成工商年报、财务报表年报\n\n个人税务：\n\t1. 每月：个人所得税申报，每月25日前完成上月的个人所得税申报</p>",
+      "published_at": "2026-03-27T11:30:27+08:00"
     },
     {
       "id": "0fbe0fb4e397",
@@ -256,7 +408,7 @@
       "author": "财务番茄酱小姐",
       "url": "http://www.bilibili.com/video/av115919925807009",
       "time": "2026-01-20 19:30",
-      "heat": 3878,
+      "heat": 3883,
       "discussions": "137",
       "tags": [
         "财税"
@@ -266,43 +418,78 @@
       "published_at": "2026-01-20T19:30:00+08:00"
     },
     {
-      "id": "21c9d51802a1",
-      "title": "企业大合规体系10讲【有课件】",
-      "summary": "买课件、更多法律实务课、法律书籍加vx：law2981423577",
+      "id": "20cdab3b3e43",
+      "title": "张金宝·企业老板财税管控必修课（完结）",
+      "summary": "张老师",
       "source": "B站",
       "platform_class": "platform-bilibili",
-      "author": "vv是law2981423577",
-      "url": "http://www.bilibili.com/video/av229124161",
-      "time": "2023-06-09 19:33",
-      "heat": 3200,
-      "discussions": "45",
+      "author": "财税会计实操UP主",
+      "url": "http://www.bilibili.com/video/av413531088",
+      "time": "2020-06-17 12:38",
+      "heat": 3318,
+      "discussions": "32",
       "tags": [
-        "实务",
-        "合规"
+        "财税"
       ],
       "isHot": false,
-      "detail": "<p>买课件、更多法律实务课、法律书籍加vx：law2981423577</p>",
-      "published_at": "2023-06-09T19:33:50+08:00"
+      "detail": "<p>张老师</p>",
+      "published_at": "2020-06-17T12:38:02+08:00"
     },
     {
-      "id": "fd7b88fdbc7a",
-      "title": "【2026会计实操】金蝶（全集）做账、账务处理、报税、节税、报表、发票、财务软件实际操作、就业指导 出纳实操上岗",
-      "summary": "【2026会计实操】金蝶（全集）做账、账务处理、报税、节税、报表、发票、财务软件实际操作、就业指导 出纳实操上岗",
+      "id": "79b32110ed25",
+      "title": "2026最新电商零基础做账报税实操（全80讲）",
+      "summary": "2026最新电商零基础做账报税实操（全80讲）",
       "source": "B站",
       "platform_class": "platform-bilibili",
-      "author": "黑马网创工作室",
-      "url": "http://www.bilibili.com/video/av117411370046851",
-      "time": "2026-10-10 14:05",
-      "heat": 2796,
-      "discussions": "8",
+      "author": "公文写作金笔文秘",
+      "url": "http://www.bilibili.com/video/av116884531906854",
+      "time": "2026-07-09 08:36",
+      "heat": 3240,
+      "discussions": "24",
       "tags": [
-        "会计",
-        "发票",
-        "财务"
+        "做账"
       ],
       "isHot": false,
-      "detail": "<p>【2026会计实操】金蝶（全集）做账、账务处理、报税、节税、报表、发票、财务软件实际操作、就业指导 出纳实操上岗</p>",
-      "published_at": "2026-10-10T14:05:00+08:00"
+      "detail": "<p>2026最新电商零基础做账报税实操（全80讲）</p>",
+      "published_at": "2026-07-09T08:36:00+08:00"
+    },
+    {
+      "id": "a229ef027386",
+      "title": "【网中网新版机器人】财税成本流程/第一集",
+      "summary": "此视频适用于【网中网企业数字化经营管理与决策平台】，月末运营结束后进行财税流程可参考该教程，后续将发布第二集、第三集，以12月单月且年终业务进行财税讲解，此视频为独创，目前仅B站首发，其他平台均为盗版，希望帮到你们。\n第二集跳转（计提工资、制造费用分配）：https://www.bilibili.com/video/BV1bjW9zyEro/\n第三集跳转（报税）：https://www.bilib",
+      "source": "B站",
+      "platform_class": "platform-bilibili",
+      "author": "财务决策李锦堂",
+      "url": "http://www.bilibili.com/video/av115412096256642",
+      "time": "2025-10-21 20:16",
+      "heat": 3192,
+      "discussions": "33",
+      "tags": [
+        "财税"
+      ],
+      "isHot": false,
+      "detail": "<p>此视频适用于【网中网企业数字化经营管理与决策平台】，月末运营结束后进行财税流程可参考该教程，后续将发布第二集、第三集，以12月单月且年终业务进行财税讲解，此视频为独创，目前仅B站首发，其他平台均为盗版，希望帮到你们。\n第二集跳转（计提工资、制造费用分配）：https://www.bilibili.com/video/BV1bjW9zyEro/\n第三集跳转（报税）：https://www.bilib</p>",
+      "published_at": "2025-10-21T20:16:30+08:00"
+    },
+    {
+      "id": "f5a979db19c4",
+      "title": "2025最新 税务筹划课程增值税个税企业所得税风险规避合理避税税务会计教程  吴娟老师",
+      "summary": "2025最新 税务筹划课程增值税个税企业所得税风险规避合理避税税务会计教程  吴娟老师",
+      "source": "B站",
+      "platform_class": "platform-bilibili",
+      "author": "笃言教育",
+      "url": "http://www.bilibili.com/video/av346661443",
+      "time": "2022-10-18 15:35",
+      "heat": 3164,
+      "discussions": "22",
+      "tags": [
+        "税务",
+        "会计",
+        "增值税"
+      ],
+      "isHot": false,
+      "detail": "<p>2025最新 税务筹划课程增值税个税企业所得税风险规避合理避税税务会计教程  吴娟老师</p>",
+      "published_at": "2022-10-18T15:35:34+08:00"
     },
     {
       "id": "8a5bb6c70d3f",
@@ -343,22 +530,59 @@
       "published_at": "2022-11-21T20:00:00+08:00"
     },
     {
-      "id": "73137b0a49c8",
-      "title": "21天税收筹划精英特训营",
-      "summary": "21天税收筹划精英特训营",
+      "id": "2f4020315a33",
+      "title": "26国考税务面试热点：全国税务工作会议",
+      "summary": "全国税务工作会议在北京召开（税务面试必看素材，内容涵盖了 2025年税务部门取得成绩及 2026年税务部门的工作目标，内容可借鉴性高，数据较新可记忆性强。）",
       "source": "B站",
       "platform_class": "platform-bilibili",
-      "author": "账号已注销",
-      "url": "http://www.bilibili.com/video/av773186871",
-      "time": "2022-09-18 20:59",
-      "heat": 2161,
-      "discussions": "16",
+      "author": "公考路上有晨曦",
+      "url": "http://www.bilibili.com/video/av115983779890441",
+      "time": "2026-01-30 19:21",
+      "heat": 2287,
+      "discussions": "33",
       "tags": [
-        "税收"
+        "税务"
       ],
       "isHot": false,
-      "detail": "<p>21天税收筹划精英特训营</p>",
-      "published_at": "2022-09-18T20:59:19+08:00"
+      "detail": "<p>全国税务工作会议在北京召开（税务面试必看素材，内容涵盖了 2025年税务部门取得成绩及 2026年税务部门的工作目标，内容可借鉴性高，数据较新可记忆性强。）</p>",
+      "published_at": "2026-01-30T19:21:43+08:00"
+    },
+    {
+      "id": "ac868270195a",
+      "title": "发票开错了，怎么办？别慌，跟着做就行！",
+      "summary": "发票开错了，怎么办？别慌，跟着做就行！",
+      "source": "B站",
+      "platform_class": "platform-bilibili",
+      "author": "计学计会",
+      "url": "http://www.bilibili.com/video/av115378004956481",
+      "time": "2025-10-16 07:00",
+      "heat": 2287,
+      "discussions": "22",
+      "tags": [
+        "发票"
+      ],
+      "isHot": false,
+      "detail": "<p>发票开错了，怎么办？别慌，跟着做就行！</p>",
+      "published_at": "2025-10-16T07:00:00+08:00"
+    },
+    {
+      "id": "88cbb8e772a9",
+      "title": "新注册公司老板自助网上税务登记保姆级教程含一般纳税人和小规模纳税人自动筹划模板及教程#注册公司 #税务登记 #小规模 #法人 #电子税务局",
+      "summary": "-",
+      "source": "B站",
+      "platform_class": "platform-bilibili",
+      "author": "喀什润物会计培训",
+      "url": "http://www.bilibili.com/video/av115417515360356",
+      "time": "2025-10-22 19:17",
+      "heat": 2179,
+      "discussions": "77",
+      "tags": [
+        "税务",
+        "纳税"
+      ],
+      "isHot": false,
+      "detail": "<p>-</p>",
+      "published_at": "2025-10-22T19:17:51+08:00"
     },
     {
       "id": "fc9e72c5e231",
@@ -380,6 +604,43 @@
       "published_at": "2023-10-31T21:00:00+08:00"
     },
     {
+      "id": "b3e43e6ed7dc",
+      "title": "拿到营业执照之后，如何做税务登记，线上操作全流程",
+      "summary": "-",
+      "source": "B站",
+      "platform_class": "platform-bilibili",
+      "author": "财税小张",
+      "url": "http://www.bilibili.com/video/av117171355193837",
+      "time": "2026-08-28 13:07",
+      "heat": 1690,
+      "discussions": "20",
+      "tags": [
+        "税务"
+      ],
+      "isHot": false,
+      "detail": "<p>-</p>",
+      "published_at": "2026-08-28T13:07:20+08:00"
+    },
+    {
+      "id": "bd0e5551c145",
+      "title": "企业纳税实务【全129讲】【国家级精品课】",
+      "summary": "配套教材：\n企业纳税实务（第四版），书号：9787040598957，作者：宣国萍，出版社：高等教育出版社，出版时间：2023-08-31\n企业纳税实训（第四版），书号：9787040609035，作者：宣国萍，出版社：高等教育出版社，出版时间：2024-08-30",
+      "source": "B站",
+      "platform_class": "platform-bilibili",
+      "author": "爱学习的小刚子",
+      "url": "http://www.bilibili.com/video/av117029453436283",
+      "time": "2026-08-03 11:33",
+      "heat": 1593,
+      "discussions": "11",
+      "tags": [
+        "纳税",
+        "实务"
+      ],
+      "isHot": false,
+      "detail": "<p>配套教材：\n企业纳税实务（第四版），书号：9787040598957，作者：宣国萍，出版社：高等教育出版社，出版时间：2023-08-31\n企业纳税实训（第四版），书号：9787040609035，作者：宣国萍，出版社：高等教育出版社，出版时间：2024-08-30</p>",
+      "published_at": "2026-08-03T11:33:58+08:00"
+    },
+    {
       "id": "db1988d1e5f5",
       "title": "企业财税进阶课全100集【完整版私】",
       "summary": "企业财税进阶课全100集【完整版私】",
@@ -388,7 +649,7 @@
       "author": "油条紫菜汤豆浆",
       "url": "http://www.bilibili.com/video/av117315068757899",
       "time": "2026-09-22 22:09",
-      "heat": 1466,
+      "heat": 1475,
       "discussions": "22",
       "tags": [
         "财税"
@@ -396,6 +657,42 @@
       "isHot": false,
       "detail": "<p>企业财税进阶课全100集【完整版私】</p>",
       "published_at": "2026-09-22T22:09:37+08:00"
+    },
+    {
+      "id": "6ee3ead692fd",
+      "title": "移动、联通、电信手机话费开发票攻略",
+      "summary": "这些发票数额也许不多，但对于一个合格的打工人来说，\n凑发票的信条就是：蚂蚱也是肉！",
+      "source": "B站",
+      "platform_class": "platform-bilibili",
+      "author": "听光Vic",
+      "url": "http://www.bilibili.com/video/av639852663",
+      "time": "2022-06-06 19:01",
+      "heat": 1426,
+      "discussions": "20",
+      "tags": [
+        "发票"
+      ],
+      "isHot": false,
+      "detail": "<p>这些发票数额也许不多，但对于一个合格的打工人来说，\n凑发票的信条就是：蚂蚱也是肉！</p>",
+      "published_at": "2022-06-06T19:01:14+08:00"
+    },
+    {
+      "id": "2092cedbba69",
+      "title": "如何制作发票登记表",
+      "summary": "小红书",
+      "source": "B站",
+      "platform_class": "platform-bilibili",
+      "author": "醒儿11",
+      "url": "http://www.bilibili.com/video/av458817025",
+      "time": "2021-01-25 17:56",
+      "heat": 1149,
+      "discussions": "7",
+      "tags": [
+        "发票"
+      ],
+      "isHot": false,
+      "detail": "<p>小红书</p>",
+      "published_at": "2021-01-25T17:56:16+08:00"
     },
     {
       "id": "54be68274e23",
@@ -416,44 +713,6 @@
       "published_at": "2022-09-30T17:14:30+08:00"
     },
     {
-      "id": "c62190628a0f",
-      "title": "【会计实操】业务6销售退回|开具红字发票冲销（科云杯）",
-      "summary": "本视频为科云杯会计技能竞赛讲解系列，可作为会计实操课程系统学习。\n7月6日业务6 销售退回\n销售退货：当期发生销售退货时，客户要将商品实物退回至卖方，卖方需退回已收的款项或冲销已记录的应收款项，冲销对应的销售收入，同时卖方如果已经结转成本，也要冲销对应的销售收入与销售成本。\n在冲销销售收入时也要冲销销项税， 销售退货需要开具红字销售发票。\n分录如下：\n借：应收账款（红字）\n贷：主营业务收入（红字）",
-      "source": "B站",
-      "platform_class": "platform-bilibili",
-      "author": "misyusensei",
-      "url": "http://www.bilibili.com/video/av116256543873768",
-      "time": "2026-03-19 23:32",
-      "heat": 1112,
-      "discussions": "18",
-      "tags": [
-        "会计",
-        "发票",
-        "增值税"
-      ],
-      "isHot": false,
-      "detail": "<p>本视频为科云杯会计技能竞赛讲解系列，可作为会计实操课程系统学习。\n7月6日业务6 销售退回\n销售退货：当期发生销售退货时，客户要将商品实物退回至卖方，卖方需退回已收的款项或冲销已记录的应收款项，冲销对应的销售收入，同时卖方如果已经结转成本，也要冲销对应的销售收入与销售成本。\n在冲销销售收入时也要冲销销项税， 销售退货需要开具红字销售发票。\n分录如下：\n借：应收账款（红字）\n贷：主营业务收入（红字）</p>",
-      "published_at": "2026-03-19T23:32:44+08:00"
-    },
-    {
-      "id": "efedb99d6fcd",
-      "title": "中小企业的税务困境",
-      "summary": "-",
-      "source": "B站",
-      "platform_class": "platform-bilibili",
-      "author": "齐小圣讲税",
-      "url": "http://www.bilibili.com/video/av117584460519978",
-      "time": "2026-11-09 11:56",
-      "heat": 1020,
-      "discussions": "17",
-      "tags": [
-        "税务"
-      ],
-      "isHot": false,
-      "detail": "<p>-</p>",
-      "published_at": "2026-11-09T11:56:02+08:00"
-    },
-    {
       "id": "bb76aeab93e7",
       "title": "六、开具红字发票 [全电发票实操系统讲解]",
       "summary": "acc5.com",
@@ -472,100 +731,6 @@
       "published_at": "2025-03-18T11:11:08+08:00"
     },
     {
-      "id": "6339e6f5f552",
-      "title": "建筑企业经营者与财务负责人必修-建筑业必学财税课-从业务流程、合同发票，到人工社保与税务筹划把每一笔经营决策，变成看得懂、做得到的财税动作",
-      "summary": "建筑企业经营者与财务负责人必修-建筑业必学财税课-从业务流程、合同发票，到人工社保与税务筹划把每一笔经营决策，变成看得懂、做得到的财税动作-视频课件｜系统学习｜老板能听懂 财务能落地",
-      "source": "B站",
-      "platform_class": "platform-bilibili",
-      "author": "1620谷爱凌",
-      "url": "http://www.bilibili.com/video/av117097417938966",
-      "time": "2026-08-15 12:29",
-      "heat": 958,
-      "discussions": "3",
-      "tags": [
-        "税务",
-        "财税",
-        "发票"
-      ],
-      "isHot": false,
-      "detail": "<p>建筑企业经营者与财务负责人必修-建筑业必学财税课-从业务流程、合同发票，到人工社保与税务筹划把每一笔经营决策，变成看得懂、做得到的财税动作-视频课件｜系统学习｜老板能听懂 财务能落地</p>",
-      "published_at": "2026-08-15T12:29:22+08:00"
-    },
-    {
-      "id": "50ebb3005182",
-      "title": "2027最新会计实战教程(发票、做账、报税、年终全套讲解)",
-      "summary": "2027最新会计实战教程(发票、做账、报税、年终全套讲解)",
-      "source": "B站",
-      "platform_class": "platform-bilibili",
-      "author": "国学资源文化大本营",
-      "url": "http://www.bilibili.com/video/av117640412531759",
-      "time": "2026-11-19 09:09",
-      "heat": 784,
-      "discussions": "1",
-      "tags": [
-        "会计",
-        "发票",
-        "做账"
-      ],
-      "isHot": false,
-      "detail": "<p>2027最新会计实战教程(发票、做账、报税、年终全套讲解)</p>",
-      "published_at": "2026-11-19T09:09:46+08:00"
-    },
-    {
-      "id": "7f5dc98be1b0",
-      "title": "抖开票操作教程",
-      "summary": "抖开票操作教程",
-      "source": "B站",
-      "platform_class": "platform-bilibili",
-      "author": "bili_42484390111",
-      "url": "http://www.bilibili.com/video/av114312618184397",
-      "time": "2025-04-10 16:09",
-      "heat": 833,
-      "discussions": "15",
-      "tags": [],
-      "isHot": false,
-      "detail": "<p>抖开票操作教程</p>",
-      "published_at": "2025-04-10T16:09:01+08:00"
-    },
-    {
-      "id": "57ade5c94b6e",
-      "title": "初级会计：财务费用包括哪些内容",
-      "summary": "初级会计：财务费用包括哪些内容",
-      "source": "B站",
-      "platform_class": "platform-bilibili",
-      "author": "高顿会计",
-      "url": "http://www.bilibili.com/video/av203777692",
-      "time": "2021-01-21 10:22",
-      "heat": 777,
-      "discussions": "5",
-      "tags": [
-        "会计",
-        "财务"
-      ],
-      "isHot": false,
-      "detail": "<p>初级会计：财务费用包括哪些内容</p>",
-      "published_at": "2021-01-21T10:22:55+08:00"
-    },
-    {
-      "id": "4bcbffb13abe",
-      "title": "2026全能会计做账、报税、上岗实战课程 共18章节大合集",
-      "summary": "最新完整课学习私信up，奔赴 B 站交流学习体会，结伴互相督促，保持稳定学习状态最新完整课学习私信up，奔赴 B 站交流学习体会，结伴互相督促，保持稳定学习状态",
-      "source": "B站",
-      "platform_class": "platform-bilibili",
-      "author": "姑苏书院",
-      "url": "http://www.bilibili.com/video/av117654991996782",
-      "time": "2026-11-21 23:01",
-      "heat": 604,
-      "discussions": "24",
-      "tags": [
-        "会计",
-        "做账"
-      ],
-      "isHot": false,
-      "detail": "<p>最新完整课学习私信up，奔赴 B 站交流学习体会，结伴互相督促，保持稳定学习状态最新完整课学习私信up，奔赴 B 站交流学习体会，结伴互相督促，保持稳定学习状态</p>",
-      "published_at": "2026-11-21T23:01:55+08:00"
-    },
-    {
       "id": "29eb5e5f5af1",
       "title": "开票报税大练兵 | 会计实操系统教程之开票业务（一）",
       "summary": "开票报税大练兵 | 会计记账报税实操系统教程之开票业务（一）",
@@ -574,7 +739,7 @@
       "author": "马小嘴儿说财税",
       "url": "http://www.bilibili.com/video/av117674872997903",
       "time": "2026-11-25 11:45",
-      "heat": 517,
+      "heat": 524,
       "discussions": "21",
       "tags": [
         "会计"
@@ -582,6 +747,60 @@
       "isHot": false,
       "detail": "<p>开票报税大练兵 | 会计记账报税实操系统教程之开票业务（一）</p>",
       "published_at": "2026-11-25T11:45:00+08:00"
+    },
+    {
+      "id": "33d4ee4f0841",
+      "title": "最新政策！没发票也能税前扣除了",
+      "summary": "最新政策！没发票也能税前扣除了",
+      "source": "B站",
+      "platform_class": "platform-bilibili",
+      "author": "陈娣老师",
+      "url": "http://www.bilibili.com/video/av117625933798195",
+      "time": "2026-11-16 19:43",
+      "heat": 539,
+      "discussions": "6",
+      "tags": [
+        "发票"
+      ],
+      "isHot": false,
+      "detail": "<p>最新政策！没发票也能税前扣除了</p>",
+      "published_at": "2026-11-16T19:43:06+08:00"
+    },
+    {
+      "id": "de6f8ea33c5a",
+      "title": "开票报税大练兵-开票业务1",
+      "summary": "-",
+      "source": "B站",
+      "platform_class": "platform-bilibili",
+      "author": "学而时习芝士年糕1",
+      "url": "http://www.bilibili.com/video/av116341738576538",
+      "time": "2026-04-04 00:37",
+      "heat": 511,
+      "discussions": "3",
+      "tags": [],
+      "isHot": false,
+      "detail": "<p>-</p>",
+      "published_at": "2026-04-04T00:37:56+08:00"
+    },
+    {
+      "id": "2b4f63ebfc56",
+      "title": "财务合规与税务筹划",
+      "summary": "财务合规与税务筹划",
+      "source": "B站",
+      "platform_class": "platform-bilibili",
+      "author": "丁税研习社",
+      "url": "http://www.bilibili.com/video/av114033713746548",
+      "time": "2025-02-20 10:01",
+      "heat": 511,
+      "discussions": "6",
+      "tags": [
+        "税务",
+        "财务",
+        "合规"
+      ],
+      "isHot": false,
+      "detail": "<p>财务合规与税务筹划</p>",
+      "published_at": "2025-02-20T10:01:13+08:00"
     },
     {
       "id": "a63287956acc",
@@ -611,7 +830,7 @@
       "author": "严律己教育",
       "url": "http://www.bilibili.com/video/av117568857708017",
       "time": "2026-11-06 17:51",
-      "heat": 448,
+      "heat": 457,
       "discussions": "18",
       "tags": [
         "会计",
@@ -623,23 +842,42 @@
       "published_at": "2026-11-06T17:51:10+08:00"
     },
     {
-      "id": "2cfff308ced3",
-      "title": "2025年3月企业合规师考试：《财税合规基础知识 》第一章 绪论",
-      "summary": "2025年3月企业合规师职业能力水平考试，合规研学社督学班视频课件，更多备考资料请联系班长进督学群。",
+      "id": "b90d1737494d",
+      "title": "财务会计实务 会计会计实务 企业会计实务",
+      "summary": "财务会计实务 会计会计实务 企业会计实务",
       "source": "B站",
       "platform_class": "platform-bilibili",
-      "author": "合规研学社",
-      "url": "http://www.bilibili.com/video/av113617974334963",
-      "time": "2024-12-08 23:52",
-      "heat": 348,
+      "author": "会计学堂视频",
+      "url": "http://www.bilibili.com/video/av8834344",
+      "time": "2017-02-25 23:32",
+      "heat": 449,
       "discussions": "4",
       "tags": [
-        "财税",
-        "合规"
+        "会计",
+        "财务",
+        "实务"
       ],
       "isHot": false,
-      "detail": "<p>2025年3月企业合规师职业能力水平考试，合规研学社督学班视频课件，更多备考资料请联系班长进督学群。</p>",
-      "published_at": "2024-12-08T23:52:25+08:00"
+      "detail": "<p>财务会计实务 会计会计实务 企业会计实务</p>",
+      "published_at": "2017-02-25T23:32:54+08:00"
+    },
+    {
+      "id": "bdc00835dc29",
+      "title": "认证发票，清单导入勾选，你会吗？",
+      "summary": "认证发票，清单导入勾选，你会吗？",
+      "source": "B站",
+      "platform_class": "platform-bilibili",
+      "author": "会计实操谦谦老师",
+      "url": "http://www.bilibili.com/video/av1652790554",
+      "time": "2024-04-10 16:12",
+      "heat": 309,
+      "discussions": "9",
+      "tags": [
+        "发票"
+      ],
+      "isHot": false,
+      "detail": "<p>认证发票，清单导入勾选，你会吗？</p>",
+      "published_at": "2024-04-10T16:12:11+08:00"
     },
     {
       "id": "64ae9cae854f",
@@ -660,24 +898,6 @@
       "published_at": "2023-06-15T16:53:51+08:00"
     },
     {
-      "id": "eb9fd69a19e9",
-      "title": "开票报税大练兵 | 会计实操系统教程之开票业务（二）",
-      "summary": "开票报税大练兵 | 会计记账报税实操系统教程之开票业务（二）",
-      "source": "B站",
-      "platform_class": "platform-bilibili",
-      "author": "马小嘴儿说财税",
-      "url": "http://www.bilibili.com/video/av117691415267023",
-      "time": "2026-11-28 11:45",
-      "heat": 184,
-      "discussions": "4",
-      "tags": [
-        "会计"
-      ],
-      "isHot": false,
-      "detail": "<p>开票报税大练兵 | 会计记账报税实操系统教程之开票业务（二）</p>",
-      "published_at": "2026-11-28T11:45:00+08:00"
-    },
-    {
       "id": "4dc6ae6d1da7",
       "title": "11月起，这些财税新规开始施行",
       "summary": "11月起，这些财税新规开始施行",
@@ -696,43 +916,60 @@
       "published_at": "2026-11-02T07:00:00+08:00"
     },
     {
-      "id": "098c951554ae",
-      "title": "27新版：老会计不愿教的6大热门行业会计真账实操大全：工业/建筑/电商/贸易/金融建账实务与税务申报，搞定不同企业全盘账！",
-      "summary": "27新版：老会计不愿教的6大热门行业会计真账实操大全：工业/建筑/电商/贸易/金融建账实务与税务申报，搞定不同企业全盘账！",
+      "id": "28451be8e3f6",
+      "title": "国企合规必学！三重一大决策留痕规范指南：审计全覆盖、合规零隐患",
+      "summary": "国企合规必学！“三重一大” 决策留痕，是审计的核心，更是你履职的 “护身符”。你是否担心会议纪要被认定为走过场？是否害怕决策流程存在合规瑕疵？\n本期视频将系统梳理审计巡视中最常见的四大合规雷区，教你如何构建完整的合规证据链，并提供覆盖重大决策、人事、项目、资金的标准化留痕清单。掌握三大核心准则，让你的每一项决策都经得起最严格的审计检验，全面规避履职风险！",
       "source": "B站",
       "platform_class": "platform-bilibili",
-      "author": "财务番茄酱小姐",
-      "url": "http://www.bilibili.com/video/av117715960399446",
-      "time": "2026-12-02 20:30",
-      "heat": 162,
-      "discussions": "0",
+      "author": "国资国企高老师",
+      "url": "http://www.bilibili.com/video/av116912264582660",
+      "time": "2026-07-13 20:20",
+      "heat": 244,
+      "discussions": "4",
       "tags": [
-        "税务",
-        "会计",
-        "实务"
-      ],
-      "isHot": false,
-      "detail": "<p>27新版：老会计不愿教的6大热门行业会计真账实操大全：工业/建筑/电商/贸易/金融建账实务与税务申报，搞定不同企业全盘账！</p>",
-      "published_at": "2026-12-02T20:30:00+08:00"
-    },
-    {
-      "id": "b3a3121bbbd5",
-      "title": "跨境电商亚马逊报送涉税信息，公司店铺税务合规要求解决方案",
-      "summary": "跨境电商亚马逊报送涉税信息，公司店铺税务合规要求解决方案",
-      "source": "B站",
-      "platform_class": "platform-bilibili",
-      "author": "WFLY跨境进化论-亚马逊",
-      "url": "http://www.bilibili.com/video/av115383608546369",
-      "time": "2025-10-16 19:30",
-      "heat": 224,
-      "discussions": "15",
-      "tags": [
-        "税务",
         "合规"
       ],
       "isHot": false,
-      "detail": "<p>跨境电商亚马逊报送涉税信息，公司店铺税务合规要求解决方案</p>",
-      "published_at": "2025-10-16T19:30:23+08:00"
+      "detail": "<p>国企合规必学！“三重一大” 决策留痕，是审计的核心，更是你履职的 “护身符”。你是否担心会议纪要被认定为走过场？是否害怕决策流程存在合规瑕疵？\n本期视频将系统梳理审计巡视中最常见的四大合规雷区，教你如何构建完整的合规证据链，并提供覆盖重大决策、人事、项目、资金的标准化留痕清单。掌握三大核心准则，让你的每一项决策都经得起最严格的审计检验，全面规避履职风险！</p>",
+      "published_at": "2026-07-13T20:20:00+08:00"
+    },
+    {
+      "id": "cfda18182181",
+      "title": "律师绕不开的8大企业税务合规高频难点问题及实务处理",
+      "summary": "法学，法考，商法等等系列持续share，展示只是部分哦，over看猪业减界\n\n\n现阶段税务痛点根源概说\n热门税收事件风险启示\n顶层架构安排的筹划关注\n股权代持安排涉税关注\n税收洼地安排涉税关注\n个税与社保的筹划关注\n无票扣除的处理方法\n虚开发票的风险防范\n股权交易的筹划关注",
+      "source": "B站",
+      "platform_class": "platform-bilibili",
+      "author": "法学有讠果ck91jd",
+      "url": "http://www.bilibili.com/video/av114419472269510",
+      "time": "2025-04-29 13:00",
+      "heat": 244,
+      "discussions": "1",
+      "tags": [
+        "税收",
+        "税务",
+        "发票"
+      ],
+      "isHot": false,
+      "detail": "<p>法学，法考，商法等等系列持续share，展示只是部分哦，over看猪业减界\n\n\n现阶段税务痛点根源概说\n热门税收事件风险启示\n顶层架构安排的筹划关注\n股权代持安排涉税关注\n税收洼地安排涉税关注\n个税与社保的筹划关注\n无票扣除的处理方法\n虚开发票的风险防范\n股权交易的筹划关注</p>",
+      "published_at": "2025-04-29T13:00:23+08:00"
+    },
+    {
+      "id": "e2c20e8cd24a",
+      "title": "一条视频讲清楚，电商企业所有财税问题！",
+      "summary": "一条视频讲清楚，电商企业所有财税问题！",
+      "source": "B站",
+      "platform_class": "platform-bilibili",
+      "author": "电商志",
+      "url": "http://www.bilibili.com/video/av117454336493945",
+      "time": "2026-10-17 12:25",
+      "heat": 222,
+      "discussions": "0",
+      "tags": [
+        "财税"
+      ],
+      "isHot": false,
+      "detail": "<p>一条视频讲清楚，电商企业所有财税问题！</p>",
+      "published_at": "2026-10-17T12:25:44+08:00"
     },
     {
       "id": "31f9fa91ea3e",
@@ -763,7 +1000,7 @@
       "author": "岳麓课堂",
       "url": "http://www.bilibili.com/video/av117517284540629",
       "time": "2026-10-28 15:21",
-      "heat": 212,
+      "heat": 213,
       "discussions": "1",
       "tags": [
         "税务",
@@ -813,25 +1050,6 @@
       "published_at": "2023-10-24T16:24:04+08:00"
     },
     {
-      "id": "78f1960ac3b1",
-      "title": "谁还在一张张打印发票？电子税务局发票批量操作教程快收藏！",
-      "summary": "如何批量下载打印发票？今天1招教会你！首先，登录电子税务局，依次点击【我要办税】，【发票使用】，【发票查询统计】。下一步，点击【全量发票查询】；然后查询类型选【取得发票】，再设置好开票起止日期，点击【查询】。查询结果出来后，勾选要批量打印的发票，点击上方【下载】，选择【下载选中】；接着选【PDF文件】，点【确定】，再点击【我知道了】。回到上一级，点击【发票查询统计】，再找到【批量导入导出进度查询】",
-      "source": "B站",
-      "platform_class": "platform-bilibili",
-      "author": "计学计会",
-      "url": "http://www.bilibili.com/video/av115796630179849",
-      "time": "2025-12-29 07:02",
-      "heat": 194,
-      "discussions": "4",
-      "tags": [
-        "税务",
-        "发票"
-      ],
-      "isHot": false,
-      "detail": "<p>如何批量下载打印发票？今天1招教会你！首先，登录电子税务局，依次点击【我要办税】，【发票使用】，【发票查询统计】。下一步，点击【全量发票查询】；然后查询类型选【取得发票】，再设置好开票起止日期，点击【查询】。查询结果出来后，勾选要批量打印的发票，点击上方【下载】，选择【下载选中】；接着选【PDF文件】，点【确定】，再点击【我知道了】。回到上一级，点击【发票查询统计】，再找到【批量导入导出进度查询】</p>",
-      "published_at": "2025-12-29T07:02:00+08:00"
-    },
-    {
       "id": "c52f8fe57beb",
       "title": "利用设立分公司和子公司进行税务筹划",
       "summary": "利用设立分公司和子公司进行税务筹划",
@@ -848,24 +1066,6 @@
       "isHot": false,
       "detail": "<p>利用设立分公司和子公司进行税务筹划</p>",
       "published_at": "2022-10-04T18:31:07+08:00"
-    },
-    {
-      "id": "5e896b9bb3e3",
-      "title": "开票报税大练兵-电子税务局个人版2",
-      "summary": "电子税务局个人版2比电子税务局个人版1业务较简单, 同样需要注意检查仔细数据是否同步",
-      "source": "B站",
-      "platform_class": "platform-bilibili",
-      "author": "学而时习芝士年糕1",
-      "url": "http://www.bilibili.com/video/av116883374282776",
-      "time": "2026-07-08 16:19",
-      "heat": 176,
-      "discussions": "1",
-      "tags": [
-        "税务"
-      ],
-      "isHot": false,
-      "detail": "<p>电子税务局个人版2比电子税务局个人版1业务较简单, 同样需要注意检查仔细数据是否同步</p>",
-      "published_at": "2026-07-08T16:19:51+08:00"
     },
     {
       "id": "a6285dcd29bf",
@@ -887,121 +1087,79 @@
       "published_at": "2025-07-22T13:47:41+08:00"
     },
     {
-      "id": "a30bdcc5b402",
-      "title": "opc创业/一人公司/老板要学的财税知识/opc零基础教程/opc一人公司教程/opc一人公司财税风险/老板财税实操/老板财税必修课/财税合规",
-      "summary": "了解更多opc创业指南、咨询opc相关问题，每周免费公开课 更多做账、报税、出纳、软件应用、税务筹划、财务管理、税务风险等教程.\n最近好多朋友私信问我，一人有限公司也就是 OPC，到底值不值得注册 —— 既动心于它注册简单、自己说了算，又怕踩无限连带责任的坑，纠结得不行。做财税这几年，我见过太多老板在这上面栽跟头：有人还抱着老观念，以为一人公司最低要 10 万注册资本；有人图省事随便填了几百万认缴",
+      "id": "a0fcb73e8e0f",
+      "title": "税务合规的意义",
+      "summary": "税务合规的意义",
       "source": "B站",
       "platform_class": "platform-bilibili",
-      "author": "懂点会计",
-      "url": "http://www.bilibili.com/video/av117703209655748",
-      "time": "2026-11-30 11:46",
-      "heat": 117,
-      "discussions": "2",
-      "tags": [
-        "税务",
-        "财税",
-        "财务"
-      ],
-      "isHot": false,
-      "detail": "<p>了解更多opc创业指南、咨询opc相关问题，每周免费公开课 更多做账、报税、出纳、软件应用、税务筹划、财务管理、税务风险等教程.\n最近好多朋友私信问我，一人有限公司也就是 OPC，到底值不值得注册 —— 既动心于它注册简单、自己说了算，又怕踩无限连带责任的坑，纠结得不行。做财税这几年，我见过太多老板在这上面栽跟头：有人还抱着老观念，以为一人公司最低要 10 万注册资本；有人图省事随便填了几百万认缴</p>",
-      "published_at": "2026-11-30T11:46:23+08:00"
-    },
-    {
-      "id": "ad5cda83805c",
-      "title": "增值税一般纳税人申报",
-      "summary": "增值税一般纳税人申报",
-      "source": "B站",
-      "platform_class": "platform-bilibili",
-      "author": "acx2345",
-      "url": "http://www.bilibili.com/video/av117562113263134",
-      "time": "2026-11-05 13:14",
-      "heat": 146,
+      "author": "懂点税",
+      "url": "http://www.bilibili.com/video/av362599828",
+      "time": "2023-08-22 17:55",
+      "heat": 167,
       "discussions": "3",
       "tags": [
-        "纳税",
-        "增值税",
-        "申报"
-      ],
-      "isHot": false,
-      "detail": "<p>增值税一般纳税人申报</p>",
-      "published_at": "2026-11-05T13:14:33+08:00"
-    },
-    {
-      "id": "5aa1e068f085",
-      "title": "初级会计2027备考《实务》马勇零基础精讲课程【固定资产的4种折旧方法】#零基础小白入门初级会计",
-      "summary": "初级会计2027备考《实务》马勇零基础精讲课程【固定资产的4种折旧方法】#零基础小白入门初级会计",
-      "source": "B站",
-      "platform_class": "platform-bilibili",
-      "author": "马勇老师讲会计",
-      "url": "http://www.bilibili.com/video/av117783572515661",
-      "time": "2026-12-14 20:00",
-      "heat": 80,
-      "discussions": "0",
-      "tags": [
-        "会计",
-        "实务"
-      ],
-      "isHot": false,
-      "detail": "<p>初级会计2027备考《实务》马勇零基础精讲课程【固定资产的4种折旧方法】#零基础小白入门初级会计</p>",
-      "published_at": "2026-12-14T20:00:00+08:00"
-    },
-    {
-      "id": "8b967cf09ab9",
-      "title": "电商企业6个税务风险点，账上一查就露",
-      "summary": "多数电商企业的税务问题不是在稽查时才出现的，是账上早就摆着，只是没人按风险点逐个过。\n\n这节列出 6 个高发风险点，每个都给「长什么样、从哪个科目能看出来、先改哪一步」。看完能直接对着自己的账做一次自查。\n\n22 分钟。适合老板和财务一起看，两边看到的东西不一样。\n\n完整体系在《电商企业财税合规实操方案》47 讲 ¥699\nhttps://m.bilibili.com/cheese/play/ss",
-      "source": "B站",
-      "platform_class": "platform-bilibili",
-      "author": "匠财财税",
-      "url": "http://www.bilibili.com/video/av115070075933216",
-      "time": "2025-08-22 10:38",
-      "heat": 123,
-      "discussions": "1",
-      "tags": [
         "税务",
-        "财税",
-        "财务"
+        "合规"
       ],
       "isHot": false,
-      "detail": "<p>多数电商企业的税务问题不是在稽查时才出现的，是账上早就摆着，只是没人按风险点逐个过。\n\n这节列出 6 个高发风险点，每个都给「长什么样、从哪个科目能看出来、先改哪一步」。看完能直接对着自己的账做一次自查。\n\n22 分钟。适合老板和财务一起看，两边看到的东西不一样。\n\n完整体系在《电商企业财税合规实操方案》47 讲 ¥699\nhttps://m.bilibili.com/cheese/play/ss</p>",
-      "published_at": "2025-08-22T10:38:31+08:00"
+      "detail": "<p>税务合规的意义</p>",
+      "published_at": "2023-08-22T17:55:10+08:00"
     },
     {
-      "id": "e338a1aedee7",
-      "title": "零基础转行做会计没人带、怕做错账担责任？27新版会计真账实操全套训练营，保姆级沉浸式教学！还原商业与工业企业120笔真实业务单据，手把手教财务软件做账、电子税务",
-      "summary": "零基础转行做会计没人带、怕做错账担责任？27新版会计真账实操全套训练营，保姆级沉浸式教学！还原商业与工业企业120笔真实业务单据，手把手教财务软件做账、电子税务",
+      "id": "17b51e830ef7",
+      "title": "WorkBuddy + 发票整理报销：用 AI 提效的「报销自动化」",
+      "summary": "-",
       "source": "B站",
       "platform_class": "platform-bilibili",
-      "author": "财务番茄酱小姐",
-      "url": "http://www.bilibili.com/video/av117721513593824",
-      "time": "2026-12-03 19:30",
-      "heat": 80,
-      "discussions": "0",
-      "tags": [
-        "税务",
-        "会计",
-        "财务"
-      ],
-      "isHot": false,
-      "detail": "<p>零基础转行做会计没人带、怕做错账担责任？27新版会计真账实操全套训练营，保姆级沉浸式教学！还原商业与工业企业120笔真实业务单据，手把手教财务软件做账、电子税务</p>",
-      "published_at": "2026-12-03T19:30:00+08:00"
-    },
-    {
-      "id": "6afde8ebc11b",
-      "title": "税局导出进项发票明细，两步变成台账模板，再也不用重复建表",
-      "summary": "导出来不会用？列太多太乱？\n两步搞定——隐藏无用列，VALUE函数转数值，右边补业务字段\n 每月新数据直接粘贴，格式永远对齐\n月末对账、统计进项税额全在一张表里搞定\n不需要另外再建台账",
-      "source": "B站",
-      "platform_class": "platform-bilibili",
-      "author": "老财务的实操笔记",
-      "url": "http://www.bilibili.com/video/av116289930534678",
-      "time": "2026-03-25 20:59",
-      "heat": 117,
+      "author": "13ona小王",
+      "url": "http://www.bilibili.com/video/av117164979787531",
+      "time": "2026-08-27 17:38",
+      "heat": 145,
       "discussions": "0",
       "tags": [
         "发票"
       ],
       "isHot": false,
-      "detail": "<p>导出来不会用？列太多太乱？\n两步搞定——隐藏无用列，VALUE函数转数值，右边补业务字段\n 每月新数据直接粘贴，格式永远对齐\n月末对账、统计进项税额全在一张表里搞定\n不需要另外再建台账</p>",
-      "published_at": "2026-03-25T20:59:20+08:00"
+      "detail": "<p>-</p>",
+      "published_at": "2026-08-27T17:38:00+08:00"
+    },
+    {
+      "id": "9ffe560da3f1",
+      "title": "【全35集】财务数据分析与可视化实战教程，零基础入门到精通，财务人必看！（全程干货）",
+      "summary": "【全35集】财务数据分析与可视化实战教程，零基础入门到精通，财务人必看！（全程干货）",
+      "source": "B站",
+      "platform_class": "platform-bilibili",
+      "author": "给我一小把葱",
+      "url": "http://www.bilibili.com/video/av117754849921687",
+      "time": "2026-12-09 17:25",
+      "heat": 83,
+      "discussions": "1",
+      "tags": [
+        "财务"
+      ],
+      "isHot": false,
+      "detail": "<p>【全35集】财务数据分析与可视化实战教程，零基础入门到精通，财务人必看！（全程干货）</p>",
+      "published_at": "2026-12-09T17:25:00+08:00"
+    },
+    {
+      "id": "92986028d429",
+      "title": "财务会计【全101讲】【国家级精品课】",
+      "summary": "配套教材：\n《初级会计实务》，书号：9787040610772，作者：正保会计网校，出版社：高等教育出版社，出版时间：2025",
+      "source": "B站",
+      "platform_class": "platform-bilibili",
+      "author": "最美的期待hr",
+      "url": "http://www.bilibili.com/video/av117753641966575",
+      "time": "2026-12-09 09:04",
+      "heat": 76,
+      "discussions": "1",
+      "tags": [
+        "会计",
+        "财务",
+        "实务"
+      ],
+      "isHot": false,
+      "detail": "<p>配套教材：\n《初级会计实务》，书号：9787040610772，作者：正保会计网校，出版社：高等教育出版社，出版时间：2025</p>",
+      "published_at": "2026-12-09T09:04:44+08:00"
     },
     {
       "id": "9d177b49d9bd",
@@ -1022,24 +1180,23 @@
       "published_at": "2025-12-25T13:31:03+08:00"
     },
     {
-      "id": "92986028d429",
-      "title": "财务会计【全101讲】【国家级精品课】",
-      "summary": "配套教材：\n《初级会计实务》，书号：9787040610772，作者：正保会计网校，出版社：高等教育出版社，出版时间：2025",
+      "id": "94898ba8b1e9",
+      "title": "2026海南专升本财务会计考前冲刺备考攻略——易学仕专升本",
+      "summary": "2026海南专升本财务会计考前冲刺备考攻略——易学仕专升本",
       "source": "B站",
       "platform_class": "platform-bilibili",
-      "author": "最美的期待hr",
-      "url": "http://www.bilibili.com/video/av117753641966575",
-      "time": "2026-12-09 09:04",
-      "heat": 60,
-      "discussions": "1",
+      "author": "易学仕专升本",
+      "url": "http://www.bilibili.com/video/av116162641794729",
+      "time": "2026-03-03 09:37",
+      "heat": 105,
+      "discussions": "0",
       "tags": [
         "会计",
-        "财务",
-        "实务"
+        "财务"
       ],
       "isHot": false,
-      "detail": "<p>配套教材：\n《初级会计实务》，书号：9787040610772，作者：正保会计网校，出版社：高等教育出版社，出版时间：2025</p>",
-      "published_at": "2026-12-09T09:04:44+08:00"
+      "detail": "<p>2026海南专升本财务会计考前冲刺备考攻略——易学仕专升本</p>",
+      "published_at": "2026-03-03T09:37:07+08:00"
     },
     {
       "id": "d35c7385ee2d",
@@ -1069,7 +1226,7 @@
       "author": "财务番茄酱小姐",
       "url": "http://www.bilibili.com/video/av117766124208526",
       "time": "2026-12-12 10:30",
-      "heat": 45,
+      "heat": 52,
       "discussions": "0",
       "tags": [
         "财税",
@@ -1079,24 +1236,6 @@
       "isHot": false,
       "detail": "<p>2027新版跨境电商财税合规必修课零基础保姆级全套教程！专为跨境卖家、财务转行及创业小白打造，拆解20个高频财税踩坑案例，讲透公私户分离、刷单与采购发票处理、多</p>",
       "published_at": "2026-12-12T10:30:00+08:00"
-    },
-    {
-      "id": "9aae26ce4bf2",
-      "title": "中源财税企业宣传片",
-      "summary": "中源的宣传片来啦~",
-      "source": "B站",
-      "platform_class": "platform-bilibili",
-      "author": "中源财税",
-      "url": "http://www.bilibili.com/video/av846266417",
-      "time": "2021-06-23 16:48",
-      "heat": 78,
-      "discussions": "0",
-      "tags": [
-        "财税"
-      ],
-      "isHot": false,
-      "detail": "<p>中源的宣传片来啦~</p>",
-      "published_at": "2021-06-23T16:48:26+08:00"
     },
     {
       "id": "20bfcedf59c1",
@@ -1153,60 +1292,40 @@
       "published_at": "2026-01-11T21:32:09+08:00"
     },
     {
-      "id": "2c312272c4a8",
-      "title": "财务会计学｜1.1-1 财务会计的性质",
-      "summary": "-",
+      "id": "c7a96b8a182d",
+      "title": "T+发票管理",
+      "summary": "T+发票管理",
       "source": "B站",
       "platform_class": "platform-bilibili",
-      "author": "会计自习室-苏",
-      "url": "http://www.bilibili.com/video/av115597534894743",
-      "time": "2025-11-23 17:30",
-      "heat": 58,
+      "author": "畅捷通伙伴支持",
+      "url": "http://www.bilibili.com/video/av113439481598339",
+      "time": "2024-11-07 11:14",
+      "heat": 57,
       "discussions": "1",
       "tags": [
-        "会计",
-        "财务"
+        "发票"
       ],
       "isHot": false,
-      "detail": "<p>-</p>",
-      "published_at": "2025-11-23T17:30:00+08:00"
+      "detail": "<p>T+发票管理</p>",
+      "published_at": "2024-11-07T11:14:45+08:00"
     },
     {
-      "id": "46e5babba956",
-      "title": "2025年中小微企业实用税务合规计划（下集）",
-      "summary": "2025年中小微企业实用税务合规计划（下集）",
+      "id": "df290177ad4c",
+      "title": "政府会计官方指导分录大全",
+      "summary": "政府会计官方指导分录大全",
       "source": "B站",
       "platform_class": "platform-bilibili",
-      "author": "金蝶云ERP",
-      "url": "http://www.bilibili.com/video/av114895475512479",
-      "time": "2025-07-23 12:00",
-      "heat": 53,
-      "discussions": "1",
+      "author": "小Lu在进步",
+      "url": "http://www.bilibili.com/video/av117767382566156",
+      "time": "2026-12-11 19:26",
+      "heat": 23,
+      "discussions": "0",
       "tags": [
-        "税务",
-        "合规"
+        "会计"
       ],
       "isHot": false,
-      "detail": "<p>2025年中小微企业实用税务合规计划（下集）</p>",
-      "published_at": "2025-07-23T12:00:00+08:00"
-    },
-    {
-      "id": "ab20fd09e442",
-      "title": "从公司拿钱的25个合规方法精选（1）",
-      "summary": "从公司拿钱的25个合规方法精选（1）",
-      "source": "B站",
-      "platform_class": "platform-bilibili",
-      "author": "金蝶云ERP",
-      "url": "http://www.bilibili.com/video/av117470811656583",
-      "time": "2026-10-21 10:10",
-      "heat": 49,
-      "discussions": "1",
-      "tags": [
-        "合规"
-      ],
-      "isHot": false,
-      "detail": "<p>从公司拿钱的25个合规方法精选（1）</p>",
-      "published_at": "2026-10-21T10:10:00+08:00"
+      "detail": "<p>政府会计官方指导分录大全</p>",
+      "published_at": "2026-12-11T19:26:26+08:00"
     },
     {
       "id": "0f2c4b75eb68",
@@ -1227,81 +1346,43 @@
       "published_at": "2021-11-09T12:21:13+08:00"
     },
     {
-      "id": "0bebf1686a6d",
-      "title": "【Gin酱】公司内控·企业合规实务「财税领域·税务合规管理」·风险管理高阶知识·企业风险管理·搭建企业级业务合规工作流·系统性培训课程",
-      "summary": "请看一楼评论区的顶置内容，谢谢您的喜爱与资持：）",
-      "source": "B站",
-      "platform_class": "platform-bilibili",
-      "author": "干货Gin酱",
-      "url": "http://www.bilibili.com/video/av117586859725147",
-      "time": "2026-11-10 12:30",
-      "heat": 35,
-      "discussions": "1",
-      "tags": [
-        "税务",
-        "财税",
-        "实务"
-      ],
-      "isHot": false,
-      "detail": "<p>请看一楼评论区的顶置内容，谢谢您的喜爱与资持：）</p>",
-      "published_at": "2026-11-10T12:30:00+08:00"
-    },
-    {
-      "id": "103f6d9e710a",
-      "title": "【郑老师讲财税】郑开娥 中小企业财税管理必修课（30集完整版）",
-      "summary": "网络\n【郑老师讲财税】郑开娥 中小企业财税管理必修课（30集完整版）",
-      "source": "B站",
-      "platform_class": "platform-bilibili",
-      "author": "初夏大课堂",
-      "url": "http://www.bilibili.com/video/av115885985499890",
-      "time": "2026-01-13 12:57",
-      "heat": 19,
-      "discussions": "1",
-      "tags": [
-        "财税"
-      ],
-      "isHot": false,
-      "detail": "<p>网络\n【郑老师讲财税】郑开娥 中小企业财税管理必修课（30集完整版）</p>",
-      "published_at": "2026-01-13T12:57:50+08:00"
-    },
-    {
-      "id": "6a5350a94ce3",
-      "title": "发票到底怎么开才合规？",
+      "id": "a39e46400354",
+      "title": "税务合规计划案例第71招:分门别类#宁波#企业#税务稽查#税务律师#王莉萍",
       "summary": "-",
       "source": "B站",
       "platform_class": "platform-bilibili",
-      "author": "娜姐解财税",
-      "url": "http://www.bilibili.com/video/av117778220652756",
-      "time": "2026-12-13 17:16",
-      "heat": 10,
+      "author": "甬税无忧法律服务团队",
+      "url": "http://www.bilibili.com/video/av117764949869390",
+      "time": "2026-12-11 08:57",
+      "heat": 11,
       "discussions": "0",
       "tags": [
-        "发票",
+        "税务",
         "合规"
       ],
       "isHot": false,
       "detail": "<p>-</p>",
-      "published_at": "2026-12-13T17:16:48+08:00"
+      "published_at": "2026-12-11T08:57:00+08:00"
     },
     {
-      "id": "146cc92fc0c1",
-      "title": "水利企业2026年交税、减税与筹划",
-      "summary": "水利管理企业的税负，关键在收入定性、用地性质和项目身份。2026年要盯住增值税法衔接后的计税方法选择、水资源税申报和优惠目录对标。分开核算、留痕备查、事前测算，是省税不踩线的三条底线。政策以主管税务机关口径为准。",
+      "id": "365ac59dac00",
+      "title": "香港公司内地税务合规 | 税收安排・代扣代缴・人员派驻全梳理",
+      "summary": "香港公司内地税务合规 | 税收安排・代扣代缴・人员派驻全梳理",
       "source": "B站",
       "platform_class": "platform-bilibili",
-      "author": "坚果财税",
-      "url": "http://www.bilibili.com/video/av117742636238563",
-      "time": "2026-12-13 20:27",
-      "heat": 9,
+      "author": "Alan聊港企",
+      "url": "http://www.bilibili.com/video/av117784042346606",
+      "time": "2026-12-14 20:30",
+      "heat": 10,
       "discussions": "0",
       "tags": [
+        "税收",
         "税务",
-        "增值税",
-        "税法"
+        "合规"
       ],
       "isHot": false,
-      "detail": "<p>水利管理企业的税负，关键在收入定性、用地性质和项目身份。2026年要盯住增值税法衔接后的计税方法选择、水资源税申报和优惠目录对标。分开核算、留痕备查、事前测算，是省税不踩线的三条底线。政策以主管税务机关口径为准。</p>",
-      "published_at": "2026-12-13T20:27:00+08:00"
+      "detail": "<p>香港公司内地税务合规 | 税收安排・代扣代缴・人员派驻全梳理</p>",
+      "published_at": "2026-12-14T20:30:00+08:00"
     },
     {
       "id": "2b25e3d786fb",
@@ -1312,7 +1393,7 @@
       "author": "铭美专业课资料馆",
       "url": "http://www.bilibili.com/video/av117760654837031",
       "time": "2026-12-13 13:10",
-      "heat": 8,
+      "heat": 9,
       "discussions": "0",
       "tags": [
         "会计",
@@ -1324,121 +1405,23 @@
       "published_at": "2026-12-13T13:10:00+08:00"
     },
     {
-      "id": "6ab999712bc8",
-      "title": "数电票工具怎么选？四款热门发票管理软件盘点",
-      "summary": "数电票工具怎么选？四款热门发票管理软件盘点",
+      "id": "e6d65fd93463",
+      "title": "管家婆财贸 26.0 发票管理功能更新 预设开票类型，开票登记不再乱糟糟",
+      "summary": "湖南新志尚｜管家婆五星级代理商 \n湖南新志尚作为管家婆官方授权 5S 体验中心，深耕湖南市场十多年，服务覆盖长沙、株洲、湘潭、衡阳、邵阳、岳阳、常德、张家界、益阳、郴州、永州、怀化、娄底、湘西全省 14 市州。持续聚焦企业真实经营需求，以效率提升、体验优化、能力升级为核心，为企业提供一站式数字化管理解决方案，打通进销存、财务、生产、电商全链路，上门实施 + 落地培训 + 持续运维，助力湖南各类企业",
       "source": "B站",
       "platform_class": "platform-bilibili",
-      "author": "认真的钢笔bz",
-      "url": "http://www.bilibili.com/video/av115415602758701",
-      "time": "2025-10-22 11:06",
-      "heat": 14,
-      "discussions": "1",
-      "tags": [
-        "发票"
-      ],
-      "isHot": false,
-      "detail": "<p>数电票工具怎么选？四款热门发票管理软件盘点</p>",
-      "published_at": "2025-10-22T11:06:37+08:00"
-    },
-    {
-      "id": "8610ee6e61e0",
-      "title": "软件业2026年税务筹划与合规指南",
-      "summary": "2026年软件企业的税务管理，已从“被动遵从”升级为“主动规划和价值创造”。成功的路径在于：从前端合同开始，精准界定业务性质，筑牢核算基础；以研发项目为核心，规范费用归集，确保创新红利应享尽享；并以资质维护和实质性运营为底线，构建长期、稳定的优惠适用框架。唯有将税务合规深度融入企业战略与创新流程，方能在享受国家战略红利的同时，建立起可持续的核心竞争力，行稳致远。",
-      "source": "B站",
-      "platform_class": "platform-bilibili",
-      "author": "坚果财税",
-      "url": "http://www.bilibili.com/video/av116451511894674",
-      "time": "2026-04-29 20:55",
-      "heat": 7,
+      "author": "管家婆软件5S体验中心",
+      "url": "http://www.bilibili.com/video/av117301797982642",
+      "time": "2026-09-20 13:53",
+      "heat": 11,
       "discussions": "0",
       "tags": [
-        "税务",
-        "合规"
+        "发票",
+        "财务"
       ],
       "isHot": false,
-      "detail": "<p>2026年软件企业的税务管理，已从“被动遵从”升级为“主动规划和价值创造”。成功的路径在于：从前端合同开始，精准界定业务性质，筑牢核算基础；以研发项目为核心，规范费用归集，确保创新红利应享尽享；并以资质维护和实质性运营为底线，构建长期、稳定的优惠适用框架。唯有将税务合规深度融入企业战略与创新流程，方能在享受国家战略红利的同时，建立起可持续的核心竞争力，行稳致远。</p>",
-      "published_at": "2026-04-29T20:55:00+08:00"
-    },
-    {
-      "id": "8c7433baed40",
-      "title": "12 月新规汇总｜报税、报销、发票额度全梳理",
-      "summary": "12 月多项财税新规落地！个人服务费代扣代缴迎来首次申报，多地启用新版增值税申报表，铁路车票全面切换为数电票，企业银行账户税务备案仅剩最后 1 天。",
-      "source": "B站",
-      "platform_class": "platform-bilibili",
-      "author": "律政网官方号",
-      "url": "http://www.bilibili.com/video/av117703276757830",
-      "time": "2026-11-30 12:00",
-      "heat": 4,
-      "discussions": "0",
-      "tags": [
-        "税务",
-        "财税",
-        "发票"
-      ],
-      "isHot": false,
-      "detail": "<p>12 月多项财税新规落地！个人服务费代扣代缴迎来首次申报，多地启用新版增值税申报表，铁路车票全面切换为数电票，企业银行账户税务备案仅剩最后 1 天。</p>",
-      "published_at": "2026-11-30T12:00:00+08:00"
-    },
-    {
-      "id": "a287e54d8bcf",
-      "title": "2025电力企业税务筹划与政策全解析",
-      "summary": "2025年的税收政策既是挑战也是机遇。挑战在于陆上风电优惠取消、核电政策收紧；机遇在于海上风电获得新支持、清洁能源仍是发展方向。财务部门要从&quot;报税员&quot;升级为&quot;税务策略师&quot;，精准把握政策窗口期，优化投资结构，把该交的税交足，该享的优惠享尽，该避的风险避掉。\n记住十六个字：吃透政策、优化结构、精细核算、合规底线。做到了，就能在电力市场化改革的大潮中，用税务优化赢",
-      "source": "B站",
-      "platform_class": "platform-bilibili",
-      "author": "坚果财税",
-      "url": "http://www.bilibili.com/video/av115603557845077",
-      "time": "2025-11-28 11:42",
-      "heat": 5,
-      "discussions": "0",
-      "tags": [
-        "税收",
-        "税务",
-        "税收政策"
-      ],
-      "isHot": false,
-      "detail": "<p>2025年的税收政策既是挑战也是机遇。挑战在于陆上风电优惠取消、核电政策收紧；机遇在于海上风电获得新支持、清洁能源仍是发展方向。财务部门要从&quot;报税员&quot;升级为&quot;税务策略师&quot;，精准把握政策窗口期，优化投资结构，把该交的税交足，该享的优惠享尽，该避的风险避掉。\n记住十六个字：吃透政策、优化结构、精细核算、合规底线。做到了，就能在电力市场化改革的大潮中，用税务优化赢</p>",
-      "published_at": "2025-11-28T11:42:00+08:00"
-    },
-    {
-      "id": "7832495edd9e",
-      "title": "金税四期下，个人卡收款怎么解释？#深圳跨境电商#金税四期#跨境电商财税#个人卡收款#跨境资金合规#企业税务合规#鹏远财税",
-      "summary": "金税四期下，个人卡收款怎么解释？#深圳跨境电商#金税四期#跨境电商财税#个人卡收款#跨境资金合规#企业税务合规#鹏远财税",
-      "source": "B站",
-      "platform_class": "platform-bilibili",
-      "author": "鹏远财税合规王",
-      "url": "http://www.bilibili.com/video/av117727268180249",
-      "time": "2026-12-04 17:13",
-      "heat": 1,
-      "discussions": "0",
-      "tags": [
-        "税务",
-        "财税",
-        "合规"
-      ],
-      "isHot": false,
-      "detail": "<p>金税四期下，个人卡收款怎么解释？#深圳跨境电商#金税四期#跨境电商财税#个人卡收款#跨境资金合规#企业税务合规#鹏远财税</p>",
-      "published_at": "2026-12-04T17:13:48+08:00"
-    },
-    {
-      "id": "365ac59dac00",
-      "title": "香港公司内地税务合规 | 税收安排・代扣代缴・人员派驻全梳理",
-      "summary": "香港公司内地税务合规 | 税收安排・代扣代缴・人员派驻全梳理",
-      "source": "B站",
-      "platform_class": "platform-bilibili",
-      "author": "Alan聊港企",
-      "url": "http://www.bilibili.com/video/av117784042346606",
-      "time": "2026-12-14 20:30",
-      "heat": 0,
-      "discussions": "0",
-      "tags": [
-        "税收",
-        "税务",
-        "合规"
-      ],
-      "isHot": false,
-      "detail": "<p>香港公司内地税务合规 | 税收安排・代扣代缴・人员派驻全梳理</p>",
-      "published_at": "2026-12-14T20:30:00+08:00"
+      "detail": "<p>湖南新志尚｜管家婆五星级代理商 \n湖南新志尚作为管家婆官方授权 5S 体验中心，深耕湖南市场十多年，服务覆盖长沙、株洲、湘潭、衡阳、邵阳、岳阳、常德、张家界、益阳、郴州、永州、怀化、娄底、湘西全省 14 市州。持续聚焦企业真实经营需求，以效率提升、体验优化、能力升级为核心，为企业提供一站式数字化管理解决方案，打通进销存、财务、生产、电商全链路，上门实施 + 落地培训 + 持续运维，助力湖南各类企业</p>",
+      "published_at": "2026-09-20T13:53:05+08:00"
     }
   ]
 }
