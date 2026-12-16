@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T03:22:05.154933+08:00",
+  "updated_at": "2026-12-16T12:39:31.983933+08:00",
   "count": 78,
   "topics": [
     {
@@ -11,32 +11,14 @@
       "author": "小Lin说",
       "url": "https://www.bilibili.com/video/BV1mJCXzHE6q",
       "time": "2026-12-14 18:00",
-      "heat": 174118,
-      "discussions": "3752",
+      "heat": 184670,
+      "discussions": "3862",
       "tags": [
         "国债"
       ],
       "isHot": true,
       "detail": "<p>全球陷入国债危机，各国政府怎么救？</p>",
       "published_at": "2026-12-14T18:00:00+08:00"
-    },
-    {
-      "id": "9e81ad2c112f",
-      "title": "老龄化有多可怕？财政终于开始转型，钱为什么处于薛定谔状态",
-      "summary": "老龄化有多可怕？财政终于开始转型，钱为什么处于薛定谔状态",
-      "source": "B站",
-      "platform_class": "platform-bilibili",
-      "author": "南半球聊财经",
-      "url": "http://www.bilibili.com/video/av117172513021194",
-      "time": "2026-08-28 17:53",
-      "heat": 120904,
-      "discussions": "5036",
-      "tags": [
-        "财政"
-      ],
-      "isHot": true,
-      "detail": "<p>老龄化有多可怕？财政终于开始转型，钱为什么处于薛定谔状态</p>",
-      "published_at": "2026-08-28T17:53:24+08:00"
     },
     {
       "id": "86236f8f32cc",
@@ -47,8 +29,8 @@
       "author": "星话大白",
       "url": "http://www.bilibili.com/video/av117765805442016",
       "time": "2026-12-11 12:57",
-      "heat": 35770,
-      "discussions": "491",
+      "heat": 36199,
+      "discussions": "494",
       "tags": [
         "经济"
       ],
@@ -65,13 +47,13 @@
       "author": "小卷毛爱学习",
       "url": "http://www.bilibili.com/video/av333265053",
       "time": "2021-05-30 09:53",
-      "heat": 41745,
+      "heat": 41754,
       "discussions": "2143",
       "tags": [
         "宏观",
         "经济"
       ],
-      "isHot": false,
+      "isHot": true,
       "detail": "<p>【宏观经济学】经济增长</p>",
       "published_at": "2021-05-30T09:53:08+08:00"
     },
@@ -84,7 +66,7 @@
       "author": "小卷毛爱学习",
       "url": "http://www.bilibili.com/video/av418213646",
       "time": "2021-05-23 23:44",
-      "heat": 41245,
+      "heat": 41253,
       "discussions": "1247",
       "tags": [
         "宏观",
@@ -95,24 +77,6 @@
       "published_at": "2021-05-23T23:44:58+08:00"
     },
     {
-      "id": "c328e2336248",
-      "title": "12.15: 中国公布重大税制改革以促消费、明年财政开支承诺扩大、华尔街看好明年美股表现、美元兑人民币走强、A股港股美股金价收评",
-      "summary": "12.15: 中国公布重大税制改革以促消费、明年财政开支承诺扩大、华尔街看好明年美股表现、美元兑人民币走强、A股港股美股金价收评",
-      "source": "B站",
-      "platform_class": "platform-bilibili",
-      "author": "知先财情",
-      "url": "http://www.bilibili.com/video/av117787045404637",
-      "time": "2026-12-15 06:44",
-      "heat": 12332,
-      "discussions": "570",
-      "tags": [
-        "财政"
-      ],
-      "isHot": false,
-      "detail": "<p>12.15: 中国公布重大税制改革以促消费、明年财政开支承诺扩大、华尔街看好明年美股表现、美元兑人民币走强、A股港股美股金价收评</p>",
-      "published_at": "2026-12-15T06:44:19+08:00"
-    },
-    {
       "id": "6c0f825eff18",
       "title": "【宏观经济学】索洛增长模型（吃饺子理解新古典增长模型）",
       "summary": "【宏观经济学】索洛增长模型（吃饺子理解新古典增长模型）",
@@ -121,8 +85,8 @@
       "author": "经管老邢",
       "url": "http://www.bilibili.com/video/av486720754",
       "time": "2023-05-29 19:38",
-      "heat": 20899,
-      "discussions": "621",
+      "heat": 20909,
+      "discussions": "622",
       "tags": [
         "宏观",
         "经济"
@@ -130,24 +94,6 @@
       "isHot": false,
       "detail": "<p>【宏观经济学】索洛增长模型（吃饺子理解新古典增长模型）</p>",
       "published_at": "2023-05-29T19:38:00+08:00"
-    },
-    {
-      "id": "9d86af712f80",
-      "title": "本周经济数据分析：房价持续分化，社会零售增速极慢，固定投资增速大幅衰退，美元持续贬值+加息",
-      "summary": "各位请以自己逻辑为主",
-      "source": "B站",
-      "platform_class": "platform-bilibili",
-      "author": "史诗级韭菜",
-      "url": "http://www.bilibili.com/video/av117738223698700",
-      "time": "2026-12-06 15:44",
-      "heat": 9136,
-      "discussions": "474",
-      "tags": [
-        "经济"
-      ],
-      "isHot": false,
-      "detail": "<p>各位请以自己逻辑为主</p>",
-      "published_at": "2026-12-06T15:44:12+08:00"
     },
     {
       "id": "6dd98028554f",
@@ -158,7 +104,7 @@
       "author": "之了学吧",
       "url": "http://www.bilibili.com/video/av115110794303645",
       "time": "2025-08-29 15:12",
-      "heat": 13399,
+      "heat": 13401,
       "discussions": "280",
       "tags": [],
       "isHot": false,
@@ -174,8 +120,8 @@
       "author": "经管老邢",
       "url": "http://www.bilibili.com/video/av219959438",
       "time": "2022-11-10 22:41",
-      "heat": 10363,
-      "discussions": "221",
+      "heat": 10373,
+      "discussions": "223",
       "tags": [
         "宏观",
         "经济",
@@ -205,40 +151,59 @@
       "published_at": "2021-12-24T00:36:42+08:00"
     },
     {
-      "id": "0984091eaef5",
-      "title": "11月23日：太牛了！中国经济强的可怕！经济20%增速碾压全球！",
-      "summary": "-",
+      "id": "0f55350c8092",
+      "title": "STATA|实证操作，省际面板-人口老龄化对经济高质量发展的影响|异方差、自相关、截面相关、中介效应、调节效应、回归分析、单位根检验、协整检验、长面板回归分析",
+      "summary": "短面板分析+长面板分析，STATA全程操作，省级面板数据实证分析全套操作\nPS: \n白嫖提问：B站直接私信，感谢充电。 \n付费咨询：V: LunW168 |Q ：860370083",
       "source": "B站",
       "platform_class": "platform-bilibili",
-      "author": "沈逸搬运工",
-      "url": "http://www.bilibili.com/video/av117664823380365",
-      "time": "2026-11-23 16:39",
-      "heat": 5179,
-      "discussions": "132",
+      "author": "蔚梓逸_",
+      "url": "http://www.bilibili.com/video/av998196922",
+      "time": "2023-07-08 09:26",
+      "heat": 6824,
+      "discussions": "272",
       "tags": [
         "经济"
       ],
       "isHot": false,
-      "detail": "<p>-</p>",
-      "published_at": "2026-11-23T16:39:11+08:00"
+      "detail": "<p>短面板分析+长面板分析，STATA全程操作，省级面板数据实证分析全套操作\nPS: \n白嫖提问：B站直接私信，感谢充电。 \n付费咨询：V: LunW168 |Q ：860370083</p>",
+      "published_at": "2023-07-08T09:26:14+08:00"
     },
     {
-      "id": "34b6a3021fe1",
-      "title": "统计局公布十月经济数据，全面低于预期",
-      "summary": "10月社零只涨0.4%，固投、工业增加值也全部低于预期。以旧换新的钱发完了，消费为什么还是起不来？",
+      "id": "71b56aac99d7",
+      "title": "2027消费税大调整：从&#x27;工厂收税&#x27;到&#x27;前台收税&#x27;，从&#x27;土地财政&#x27;转向&#x27;消费财政&#x27;！",
+      "summary": "过去几十年，地方政府习惯了围着工厂转，只要厂子开起来，税就在门口收；以后消费税后移到零售端，哪个城市能留住消费、吸引人来花钱，哪个城市的财政日子就好过。\n以前：拼招商、拼工业、拼卖地，工厂多 = 税收多；\n以后：拼商圈、拼人气、拼消费环境，人多、消费旺 = 税收多\n上面意思很明白了：谁花钱谁交税、谁消费谁受益，这账算得比过去明白多了。\n于是明年，我们就看各地方政府为了抢消费，能卷出什么新花样了。",
       "source": "B站",
       "platform_class": "platform-bilibili",
-      "author": "老张在修仙",
-      "url": "http://www.bilibili.com/video/av117631084470024",
-      "time": "2026-11-17 17:33",
-      "heat": 5130,
-      "discussions": "110",
+      "author": "城事堂",
+      "url": "http://www.bilibili.com/video/av117789981410678",
+      "time": "2026-12-15 19:06",
+      "heat": 3260,
+      "discussions": "186",
+      "tags": [
+        "税收",
+        "财政"
+      ],
+      "isHot": false,
+      "detail": "<p>过去几十年，地方政府习惯了围着工厂转，只要厂子开起来，税就在门口收；以后消费税后移到零售端，哪个城市能留住消费、吸引人来花钱，哪个城市的财政日子就好过。\n以前：拼招商、拼工业、拼卖地，工厂多 = 税收多；\n以后：拼商圈、拼人气、拼消费环境，人多、消费旺 = 税收多\n上面意思很明白了：谁花钱谁交税、谁消费谁受益，这账算得比过去明白多了。\n于是明年，我们就看各地方政府为了抢消费，能卷出什么新花样了。</p>",
+      "published_at": "2026-12-15T19:06:24+08:00"
+    },
+    {
+      "id": "4c35bb9b4f0e",
+      "title": "中央定调2027经济：五大方向落地，明年的钱袋子就看这了",
+      "summary": "整体来说，2027年的药方，治的不仅仅是“预期”，还有“钱包”。",
+      "source": "B站",
+      "platform_class": "platform-bilibili",
+      "author": "城事堂",
+      "url": "http://www.bilibili.com/video/av117768087276008",
+      "time": "2026-12-11 22:26",
+      "heat": 3294,
+      "discussions": "81",
       "tags": [
         "经济"
       ],
       "isHot": false,
-      "detail": "<p>10月社零只涨0.4%，固投、工业增加值也全部低于预期。以旧换新的钱发完了，消费为什么还是起不来？</p>",
-      "published_at": "2026-11-17T17:33:23+08:00"
+      "detail": "<p>整体来说，2027年的药方，治的不仅仅是“预期”，还有“钱包”。</p>",
+      "published_at": "2026-12-11T22:26:11+08:00"
     },
     {
       "id": "c903238e434d",
@@ -249,7 +214,7 @@
       "author": "经管老邢",
       "url": "http://www.bilibili.com/video/av817591548",
       "time": "2022-11-12 19:15",
-      "heat": 5337,
+      "heat": 5338,
       "discussions": "27",
       "tags": [
         "宏观",
@@ -259,26 +224,6 @@
       "isHot": false,
       "detail": "<p>【宏观经济学】名义GDP和实际GDP</p>",
       "published_at": "2022-11-12T19:15:00+08:00"
-    },
-    {
-      "id": "4f53aa0b2aa3",
-      "title": "2025年上半年财政收支情况分析",
-      "summary": "本期深度解读2025年上半年财政收支情况：\n（1）个人所得税收入为什么高速增长；\n（2）增值税和企业所得税的背离说明了什么；\n（3）财政非税收入下降的影响；\n（4）财政支出和基建投资出现背离的影响；\n（5）上半年专项债使用情况分析",
-      "source": "B站",
-      "platform_class": "platform-bilibili",
-      "author": "大道有李",
-      "url": "http://www.bilibili.com/video/av114947669365696",
-      "time": "2025-07-31 20:06",
-      "heat": 5003,
-      "discussions": "69",
-      "tags": [
-        "税收",
-        "财政",
-        "增值税"
-      ],
-      "isHot": false,
-      "detail": "<p>本期深度解读2025年上半年财政收支情况：\n（1）个人所得税收入为什么高速增长；\n（2）增值税和企业所得税的背离说明了什么；\n（3）财政非税收入下降的影响；\n（4）财政支出和基建投资出现背离的影响；\n（5）上半年专项债使用情况分析</p>",
-      "published_at": "2025-07-31T20:06:47+08:00"
     },
     {
       "id": "ddf00f0c422a",
@@ -301,22 +246,6 @@
       "published_at": "2026-11-25T17:45:49+08:00"
     },
     {
-      "id": "6af03cf86d2d",
-      "title": "Excel制作能自动计算结余的收支记账表🔥",
-      "summary": "想学习更多excel技巧，获得excel表格模板、练习素材的，戳评论区哦~",
-      "source": "B站",
-      "platform_class": "platform-bilibili",
-      "author": "秋叶AIExcel",
-      "url": "http://www.bilibili.com/video/av114267873346984",
-      "time": "2025-04-03 18:00",
-      "heat": 4510,
-      "discussions": "1",
-      "tags": [],
-      "isHot": false,
-      "detail": "<p>想学习更多excel技巧，获得excel表格模板、练习素材的，戳评论区哦~</p>",
-      "published_at": "2025-04-03T18:00:00+08:00"
-    },
-    {
       "id": "7a74ee78b968",
       "title": "宏观经济学速成第十六章 经济增长",
       "summary": "笔记保持更新，链接在P2简介里",
@@ -336,25 +265,6 @@
       "published_at": "2021-12-24T07:52:15+08:00"
     },
     {
-      "id": "71b56aac99d7",
-      "title": "2027消费税大调整：从&#x27;工厂收税&#x27;到&#x27;前台收税&#x27;，从&#x27;土地财政&#x27;转向&#x27;消费财政&#x27;！",
-      "summary": "过去几十年，地方政府习惯了围着工厂转，只要厂子开起来，税就在门口收；以后消费税后移到零售端，哪个城市能留住消费、吸引人来花钱，哪个城市的财政日子就好过。\n以前：拼招商、拼工业、拼卖地，工厂多 = 税收多；\n以后：拼商圈、拼人气、拼消费环境，人多、消费旺 = 税收多\n上面意思很明白了：谁花钱谁交税、谁消费谁受益，这账算得比过去明白多了。\n于是明年，我们就看各地方政府为了抢消费，能卷出什么新花样了。",
-      "source": "B站",
-      "platform_class": "platform-bilibili",
-      "author": "城事堂",
-      "url": "http://www.bilibili.com/video/av117789981410678",
-      "time": "2026-12-15 19:06",
-      "heat": 2248,
-      "discussions": "119",
-      "tags": [
-        "税收",
-        "财政"
-      ],
-      "isHot": false,
-      "detail": "<p>过去几十年，地方政府习惯了围着工厂转，只要厂子开起来，税就在门口收；以后消费税后移到零售端，哪个城市能留住消费、吸引人来花钱，哪个城市的财政日子就好过。\n以前：拼招商、拼工业、拼卖地，工厂多 = 税收多；\n以后：拼商圈、拼人气、拼消费环境，人多、消费旺 = 税收多\n上面意思很明白了：谁花钱谁交税、谁消费谁受益，这账算得比过去明白多了。\n于是明年，我们就看各地方政府为了抢消费，能卷出什么新花样了。</p>",
-      "published_at": "2026-12-15T19:06:24+08:00"
-    },
-    {
       "id": "c27323707b9d",
       "title": "上海财政自给率跌破90%",
       "summary": "上海财政自给率跌破90%",
@@ -363,7 +273,7 @@
       "author": "熊猫智研社",
       "url": "http://www.bilibili.com/video/av117521797617775",
       "time": "2026-10-29 10:21",
-      "heat": 3790,
+      "heat": 3794,
       "discussions": "76",
       "tags": [
         "财政"
@@ -381,7 +291,7 @@
       "author": "经管老邢",
       "url": "http://www.bilibili.com/video/av354522487",
       "time": "2023-04-03 20:25",
-      "heat": 3712,
+      "heat": 3713,
       "discussions": "51",
       "tags": [
         "宏观",
@@ -392,22 +302,6 @@
       "published_at": "2023-04-03T20:25:17+08:00"
     },
     {
-      "id": "869843b23001",
-      "title": "Excel可视化图表（收入支出明细表-各账户余额明细表）",
-      "summary": "Excel可视化图表（收入支出明细表-各账户余额明细表），本表包括支出收入记账，图表样式的各种应用，Excel基本函数的的应用和提升，组合图的制作和格式调整，可视化的设计。模板制作不易，收费，想要模板可加企鹅群：369551562",
-      "source": "B站",
-      "platform_class": "platform-bilibili",
-      "author": "爱学习小糖",
-      "url": "http://www.bilibili.com/video/av748898590",
-      "time": "2023-11-27 15:31",
-      "heat": 3686,
-      "discussions": "159",
-      "tags": [],
-      "isHot": false,
-      "detail": "<p>Excel可视化图表（收入支出明细表-各账户余额明细表），本表包括支出收入记账，图表样式的各种应用，Excel基本函数的的应用和提升，组合图的制作和格式调整，可视化的设计。模板制作不易，收费，想要模板可加企鹅群：369551562</p>",
-      "published_at": "2023-11-27T15:31:34+08:00"
-    },
-    {
       "id": "ed1a81f075ed",
       "title": "《2025年国民经济和社会发展统计公报》今日发布，一起来看2025中国经济新答卷！ #统计公报解读",
       "summary": "《2025年国民经济和社会发展统计公报》今日发布，一起来看2025中国经济新答卷！ #统计公报解读",
@@ -416,7 +310,7 @@
       "author": "国家统计局",
       "url": "http://www.bilibili.com/video/av116148146345310",
       "time": "2026-02-28 20:07",
-      "heat": 3653,
+      "heat": 3654,
       "discussions": "115",
       "tags": [
         "经济"
@@ -424,6 +318,24 @@
       "isHot": false,
       "detail": "<p>《2025年国民经济和社会发展统计公报》今日发布，一起来看2025中国经济新答卷！ #统计公报解读</p>",
       "published_at": "2026-02-28T20:07:06+08:00"
+    },
+    {
+      "id": "5d8114ee3012",
+      "title": "11 月份经济数据发布，一个好消息、一个坏消息！对于未来，您怎么看？",
+      "summary": "11 月份经济数据发布，一个好消息、一个坏消息！对于未来，您怎么看？",
+      "source": "B站",
+      "platform_class": "platform-bilibili",
+      "author": "马红漫",
+      "url": "http://www.bilibili.com/video/av117789562046038",
+      "time": "2026-12-15 17:23",
+      "heat": 1813,
+      "discussions": "44",
+      "tags": [
+        "经济"
+      ],
+      "isHot": false,
+      "detail": "<p>11 月份经济数据发布，一个好消息、一个坏消息！对于未来，您怎么看？</p>",
+      "published_at": "2026-12-15T17:23:52+08:00"
     },
     {
       "id": "d615bcaaf213",
@@ -453,7 +365,7 @@
       "author": "慧考智学官网课程",
       "url": "http://www.bilibili.com/video/av116199383899716",
       "time": "2026-03-09 21:20",
-      "heat": 2569,
+      "heat": 2572,
       "discussions": "23",
       "tags": [
         "宏观",
@@ -464,61 +376,6 @@
       "published_at": "2026-03-09T21:20:49+08:00"
     },
     {
-      "id": "6818a8a2847e",
-      "title": "「PIIE」：应尽快推动财税体制改革，征收更多的累进性所得税",
-      "summary": "「PIIE」：应尽快推动财税体制改革，征收更多的累进性所得税",
-      "source": "B站",
-      "platform_class": "platform-bilibili",
-      "author": "斯温实验室",
-      "url": "http://www.bilibili.com/video/av117773103534568",
-      "time": "2026-12-12 19:41",
-      "heat": 1420,
-      "discussions": "55",
-      "tags": [
-        "财税",
-        "所得税"
-      ],
-      "isHot": false,
-      "detail": "<p>「PIIE」：应尽快推动财税体制改革，征收更多的累进性所得税</p>",
-      "published_at": "2026-12-12T19:41:40+08:00"
-    },
-    {
-      "id": "5d8114ee3012",
-      "title": "11 月份经济数据发布，一个好消息、一个坏消息！对于未来，您怎么看？",
-      "summary": "11 月份经济数据发布，一个好消息、一个坏消息！对于未来，您怎么看？",
-      "source": "B站",
-      "platform_class": "platform-bilibili",
-      "author": "马红漫",
-      "url": "http://www.bilibili.com/video/av117789562046038",
-      "time": "2026-12-15 17:23",
-      "heat": 1214,
-      "discussions": "29",
-      "tags": [
-        "经济"
-      ],
-      "isHot": false,
-      "detail": "<p>11 月份经济数据发布，一个好消息、一个坏消息！对于未来，您怎么看？</p>",
-      "published_at": "2026-12-15T17:23:52+08:00"
-    },
-    {
-      "id": "42a30e3d9378",
-      "title": "印度GDP增长8.2%？为啥全球资本却在跑路？",
-      "summary": "印度GDP增长8.2%？为啥全球资本却在跑路？",
-      "source": "B站",
-      "platform_class": "platform-bilibili",
-      "author": "老莫讲宇宙",
-      "url": "http://www.bilibili.com/video/av117788001830269",
-      "time": "2026-12-15 10:42",
-      "heat": 1141,
-      "discussions": "15",
-      "tags": [
-        "GDP"
-      ],
-      "isHot": false,
-      "detail": "<p>印度GDP增长8.2%？为啥全球资本却在跑路？</p>",
-      "published_at": "2026-12-15T10:42:30+08:00"
-    },
-    {
       "id": "5190ecb1624a",
       "title": "7.3.1货币政策-宏观经济学-高鸿业、马工程《西方经济学》-板书授课",
       "summary": "货币政策-宏观经济学-高鸿业、马工程《西方经济学》-板书授课",
@@ -527,7 +384,7 @@
       "author": "有我你不樊",
       "url": "http://www.bilibili.com/video/av934736263",
       "time": "2021-12-08 20:20",
-      "heat": 1862,
+      "heat": 1863,
       "discussions": "58",
       "tags": [
         "宏观",
@@ -538,25 +395,6 @@
       "published_at": "2021-12-08T20:20:49+08:00"
     },
     {
-      "id": "b6c6123e763b",
-      "title": "《公基-宏观经济》16分钟快速记一遍——查漏补缺",
-      "summary": "-",
-      "source": "B站",
-      "platform_class": "platform-bilibili",
-      "author": "啃杂了的饭桶",
-      "url": "http://www.bilibili.com/video/av115140959669878",
-      "time": "2025-09-04 17:20",
-      "heat": 1713,
-      "discussions": "3",
-      "tags": [
-        "宏观",
-        "经济"
-      ],
-      "isHot": false,
-      "detail": "<p>-</p>",
-      "published_at": "2025-09-04T17:20:03+08:00"
-    },
-    {
       "id": "b7cb20b7b5e5",
       "title": "26年12月15日早报：美联储官员称还需数次加息、白银重挫4% 铜跌近3%、美越签署贸易协议、DeepSeek发布Flash 1214、小汽车珠宝后移零售环节征",
       "summary": "一、圣路易斯联储主席称还需数次加息，核心通胀仍近3.5%\n二、白银重挫4%铜跌近3%，美元走强与加息预期同时施压\n三、美越签署贸易协议，越南几乎取消对美关税而美国维持20%\n四、欧洲央行任命德科斯为下一任行长，拉加德离任前或再加息25个基点\n五、强生与百时美施贵宝中风药三期未达标，施贵宝一度跌8.8%\n六、DeepSeek升级Flash，英伟达与昇腾950DT联合训练\n七、小汽车珠宝后移零售环节征",
@@ -565,8 +403,8 @@
       "author": "财经抱抱君",
       "url": "http://www.bilibili.com/video/av117787112577025",
       "time": "2026-12-15 06:53",
-      "heat": 902,
-      "discussions": "38",
+      "heat": 910,
+      "discussions": "39",
       "tags": [],
       "isHot": false,
       "detail": "<p>一、圣路易斯联储主席称还需数次加息，核心通胀仍近3.5%\n二、白银重挫4%铜跌近3%，美元走强与加息预期同时施压\n三、美越签署贸易协议，越南几乎取消对美关税而美国维持20%\n四、欧洲央行任命德科斯为下一任行长，拉加德离任前或再加息25个基点\n五、强生与百时美施贵宝中风药三期未达标，施贵宝一度跌8.8%\n六、DeepSeek升级Flash，英伟达与昇腾950DT联合训练\n七、小汽车珠宝后移零售环节征</p>",
@@ -581,7 +419,7 @@
       "author": "72经济学",
       "url": "http://www.bilibili.com/video/av117540789420174",
       "time": "2026-11-01 18:54",
-      "heat": 1478,
+      "heat": 1479,
       "discussions": "61",
       "tags": [
         "经济",
@@ -608,22 +446,41 @@
       "published_at": "2022-05-06T12:26:23+08:00"
     },
     {
-      "id": "c294ad97bf33",
-      "title": "如何看待26年一季度上海的财政自给率跌破90%？",
-      "summary": "如何看待26年一季度上海的财政自给率跌破90%？",
+      "id": "5efa20609672",
+      "title": "2026年上半年GDP公布后，山西各市的反应",
+      "summary": "-",
       "source": "B站",
       "platform_class": "platform-bilibili",
-      "author": "奎达达",
-      "url": "http://www.bilibili.com/video/av117776156983753",
-      "time": "2026-12-13 10:45",
-      "heat": 778,
-      "discussions": "3",
+      "author": "芜马滁",
+      "url": "http://www.bilibili.com/video/av117082351996942",
+      "time": "2026-08-12 19:42",
+      "heat": 1221,
+      "discussions": "98",
       "tags": [
-        "财政"
+        "GDP"
       ],
       "isHot": false,
-      "detail": "<p>如何看待26年一季度上海的财政自给率跌破90%？</p>",
-      "published_at": "2026-12-13T10:45:00+08:00"
+      "detail": "<p>-</p>",
+      "published_at": "2026-08-12T19:42:42+08:00"
+    },
+    {
+      "id": "8eae59f01c98",
+      "title": "【宏观经济学】第十一回：宏观经济政策 | 你知道我们国家疫情下的政策怎么考吗？",
+      "summary": "锦鲤学长2023经济学考研①群：951368672（已满）\n锦鲤学长2023经济学考研②群：633730327（已满）\n锦鲤学长2023经济学考研④群：920669339（刚开）（备注：23-报考院校-报考专业；每节课的讲义提前分享在群里，没空收费，没空打广告）",
+      "source": "B站",
+      "platform_class": "platform-bilibili",
+      "author": "实事求是的锦鲤学长",
+      "url": "http://www.bilibili.com/video/av812354015",
+      "time": "2022-06-10 00:47",
+      "heat": 1128,
+      "discussions": "275",
+      "tags": [
+        "宏观",
+        "经济"
+      ],
+      "isHot": false,
+      "detail": "<p>锦鲤学长2023经济学考研①群：951368672（已满）\n锦鲤学长2023经济学考研②群：633730327（已满）\n锦鲤学长2023经济学考研④群：920669339（刚开）（备注：23-报考院校-报考专业；每节课的讲义提前分享在群里，没空收费，没空打广告）</p>",
+      "published_at": "2022-06-10T00:47:44+08:00"
     },
     {
       "id": "246af6f54965",
@@ -653,7 +510,7 @@
       "author": "合纵观察",
       "url": "http://www.bilibili.com/video/av117770435960378",
       "time": "2026-12-12 08:29",
-      "heat": 591,
+      "heat": 599,
       "discussions": "2",
       "tags": [
         "财政",
@@ -673,7 +530,7 @@
       "author": "中国工业报",
       "url": "http://www.bilibili.com/video/av117766157836283",
       "time": "2026-12-11 14:08",
-      "heat": 594,
+      "heat": 600,
       "discussions": "0",
       "tags": [
         "经济"
@@ -710,8 +567,8 @@
       "author": "郑炳经济学考研官方",
       "url": "http://www.bilibili.com/video/av117760487135661",
       "time": "2026-12-10 18:00",
-      "heat": 463,
-      "discussions": "15",
+      "heat": 486,
+      "discussions": "17",
       "tags": [
         "宏观",
         "经济"
@@ -719,6 +576,43 @@
       "isHot": false,
       "detail": "<p>临考密押第二讲：我国当前宏观经济现状、政策及高质量发展。\n今年经济学宏观论述题，可能是最好写的一年。\n不是猜题，是方向太明确：只要考宏观经济政策、高质量发展、新质生产力，往&quot;供强需弱&quot;上引，答案就有落点。来看看怎么拿高分！\n临考密押系列会更新到考前！加油！</p>",
       "published_at": "2026-12-10T18:00:00+08:00"
+    },
+    {
+      "id": "4197bb399525",
+      "title": "津门——2026年天津市GDP&amp;人均GDP预测",
+      "summary": "-",
+      "source": "B站",
+      "platform_class": "platform-bilibili",
+      "author": "4092吖",
+      "url": "http://www.bilibili.com/video/av117739565876372",
+      "time": "2026-12-06 21:22",
+      "heat": 494,
+      "discussions": "89",
+      "tags": [
+        "GDP"
+      ],
+      "isHot": false,
+      "detail": "<p>-</p>",
+      "published_at": "2026-12-06T21:22:44+08:00"
+    },
+    {
+      "id": "b8c6590a1186",
+      "title": "宏-04-财政收支体系(初步)",
+      "summary": "-",
+      "source": "B站",
+      "platform_class": "platform-bilibili",
+      "author": "张涔子沐",
+      "url": "http://www.bilibili.com/video/av639236297",
+      "time": "2022-05-17 21:44",
+      "heat": 759,
+      "discussions": "13",
+      "tags": [
+        "财政",
+        "财政收支"
+      ],
+      "isHot": false,
+      "detail": "<p>-</p>",
+      "published_at": "2022-05-17T21:44:27+08:00"
     },
     {
       "id": "9714ee090c6e",
@@ -739,45 +633,6 @@
       "published_at": "2022-03-23T23:25:58+08:00"
     },
     {
-      "id": "0cc3a1ed5694",
-      "title": "47.宏观经济学：财政政策",
-      "summary": "本课程是宏观经济学的基础课程，参考书为曼昆《经济学原理（宏观）》，主要以中国视角展开，我在其中加入了自己的一些理解、研究。本课程适合经济、管理类本科一年级同学，高校其他专业对经济学感兴趣的同学，以及其他希望对经济学有所了解的同学。",
-      "source": "B站",
-      "platform_class": "platform-bilibili",
-      "author": "李三石教授",
-      "url": "http://www.bilibili.com/video/av898511173",
-      "time": "2022-07-19 18:32",
-      "heat": 744,
-      "discussions": "4",
-      "tags": [
-        "财政",
-        "宏观",
-        "经济"
-      ],
-      "isHot": false,
-      "detail": "<p>本课程是宏观经济学的基础课程，参考书为曼昆《经济学原理（宏观）》，主要以中国视角展开，我在其中加入了自己的一些理解、研究。本课程适合经济、管理类本科一年级同学，高校其他专业对经济学感兴趣的同学，以及其他希望对经济学有所了解的同学。</p>",
-      "published_at": "2022-07-19T18:32:40+08:00"
-    },
-    {
-      "id": "0b8ac71e453c",
-      "title": "7.4.5（选学）政策无效性命题-宏观经济学-高鸿业、马工程《西方经济学》-板书授课",
-      "summary": "（选学）政策无效性命题-宏观经济学-高鸿业、马工程《西方经济学》-板书授课",
-      "source": "B站",
-      "platform_class": "platform-bilibili",
-      "author": "有我你不樊",
-      "url": "http://www.bilibili.com/video/av892434673",
-      "time": "2021-12-16 22:09",
-      "heat": 725,
-      "discussions": "19",
-      "tags": [
-        "宏观",
-        "经济"
-      ],
-      "isHot": false,
-      "detail": "<p>（选学）政策无效性命题-宏观经济学-高鸿业、马工程《西方经济学》-板书授课</p>",
-      "published_at": "2021-12-16T22:09:41+08:00"
-    },
-    {
       "id": "5cff8acf5ba3",
       "title": "【经济学临考密押】②我国当前宏观经济政策//论述题预测//炳哥",
       "summary": "密押二：热点论述题预测及作答点拨-我国当前宏观经济政策\n长达16年的宏观经济政策大转向，注定会成为今年大热门论述题之一！\n本次密押视频包含【高分答题模版】：标准框架+数据支撑+模型支持+官话润色。",
@@ -786,7 +641,7 @@
       "author": "郑炳经济学考研官方",
       "url": "http://www.bilibili.com/video/av115699708074956",
       "time": "2025-12-11 18:05",
-      "heat": 683,
+      "heat": 684,
       "discussions": "8",
       "tags": [
         "宏观",
@@ -797,22 +652,23 @@
       "published_at": "2025-12-11T18:05:00+08:00"
     },
     {
-      "id": "e725b3516220",
-      "title": "2026大连市GDP预测",
-      "summary": "-",
+      "id": "e46d052b0db5",
+      "title": "财政科普 | 快速查找全国财政预算和决算数据的方法",
+      "summary": "感谢支持，会持续更新！",
       "source": "B站",
       "platform_class": "platform-bilibili",
-      "author": "GX_八桂大地",
-      "url": "http://www.bilibili.com/video/av117688009493485",
-      "time": "2026-11-27 18:52",
-      "heat": 440,
-      "discussions": "26",
+      "author": "经济小分子",
+      "url": "http://www.bilibili.com/video/av894843182",
+      "time": "2022-03-17 14:44",
+      "heat": 615,
+      "discussions": "12",
       "tags": [
-        "GDP"
+        "财政",
+        "预算"
       ],
       "isHot": false,
-      "detail": "<p>-</p>",
-      "published_at": "2026-11-27T18:52:49+08:00"
+      "detail": "<p>感谢支持，会持续更新！</p>",
+      "published_at": "2022-03-17T14:44:55+08:00"
     },
     {
       "id": "e98780241cfe",
@@ -835,22 +691,22 @@
       "published_at": "2020-06-08T09:51:11+08:00"
     },
     {
-      "id": "1df161c5e987",
-      "title": "12月14日，三部委联合发文，5类商品的消费税从生产端挪到零售端。真正的看点在后面：油电税基什么时候拉平，消费税什么时候下划，土地财政退场之后，城市之间竞争",
+      "id": "e725b3516220",
+      "title": "2026大连市GDP预测",
       "summary": "-",
       "source": "B站",
       "platform_class": "platform-bilibili",
-      "author": "垚森的开鑫视界",
-      "url": "http://www.bilibili.com/video/av117787917883792",
-      "time": "2026-12-15 10:19",
-      "heat": 308,
-      "discussions": "5",
+      "author": "GX_八桂大地",
+      "url": "http://www.bilibili.com/video/av117688009493485",
+      "time": "2026-11-27 18:52",
+      "heat": 441,
+      "discussions": "26",
       "tags": [
-        "财政"
+        "GDP"
       ],
       "isHot": false,
       "detail": "<p>-</p>",
-      "published_at": "2026-12-15T10:19:14+08:00"
+      "published_at": "2026-11-27T18:52:49+08:00"
     },
     {
       "id": "aaa2c0836e7c",
@@ -910,38 +766,40 @@
       "published_at": "2025-02-03T17:12:19+08:00"
     },
     {
-      "id": "8198ec00680f",
-      "title": "图知道｜政策留余量，改革补缺口：2027经济政策在下一盘什么棋",
-      "summary": "在“十五五”实现良好开局之际，12月7日的中共中央政治局会议，为2027年经济工作划定框架。新闻通稿中“稳”字出现16次，这背后有四个值得关注的信号。一条视频带你读懂2027年经济工作的重点方向。文案/张均斌 AI生成、剪辑/张玉佳 路雨琦",
+      "id": "40ad9d81ec5c",
+      "title": "国家统计局发布11月经济数据：中国经济大换心",
+      "summary": "国家统计局发布11月经济数据：中国经济大换心",
       "source": "B站",
       "platform_class": "platform-bilibili",
-      "author": "中国青年报",
-      "url": "http://www.bilibili.com/video/av117759715317092",
-      "time": "2026-12-10 10:48",
-      "heat": 263,
-      "discussions": "0",
+      "author": "AI和宏观笔记",
+      "url": "http://www.bilibili.com/video/av117789595534966",
+      "time": "2026-12-15 17:26",
+      "heat": 241,
+      "discussions": "3",
       "tags": [
         "经济"
       ],
       "isHot": false,
-      "detail": "<p>在“十五五”实现良好开局之际，12月7日的中共中央政治局会议，为2027年经济工作划定框架。新闻通稿中“稳”字出现16次，这背后有四个值得关注的信号。一条视频带你读懂2027年经济工作的重点方向。文案/张均斌 AI生成、剪辑/张玉佳 路雨琦</p>",
-      "published_at": "2026-12-10T10:48:47+08:00"
+      "detail": "<p>国家统计局发布11月经济数据：中国经济大换心</p>",
+      "published_at": "2026-12-15T17:26:41+08:00"
     },
     {
-      "id": "5c83af4a3c76",
-      "title": "全国楼市数据公布！新房销售面积下降，二手房交易网签面积增长",
-      "summary": "全国楼市数据公布！新房销售面积下降，二手房交易网签面积增长",
+      "id": "921b6bf218ba",
+      "title": "重磅，终于出手了！消费税改革正式启动，地方财政要变天？体制内专家点破真相！",
+      "summary": "-",
       "source": "B站",
       "platform_class": "platform-bilibili",
-      "author": "中新视频",
-      "url": "http://www.bilibili.com/video/av117788740028080",
-      "time": "2026-12-15 13:50",
-      "heat": 221,
-      "discussions": "1",
-      "tags": [],
+      "author": "谷谷观影",
+      "url": "http://www.bilibili.com/video/av117791122261224",
+      "time": "2026-12-16 09:28",
+      "heat": 213,
+      "discussions": "10",
+      "tags": [
+        "财政"
+      ],
       "isHot": false,
-      "detail": "<p>全国楼市数据公布！新房销售面积下降，二手房交易网签面积增长</p>",
-      "published_at": "2026-12-15T13:50:14+08:00"
+      "detail": "<p>-</p>",
+      "published_at": "2026-12-16T09:28:00+08:00"
     },
     {
       "id": "8f08e4c59f25",
@@ -952,7 +810,7 @@
       "author": "外刊观止",
       "url": "http://www.bilibili.com/video/av117785116017568",
       "time": "2026-12-15 18:00",
-      "heat": 156,
+      "heat": 176,
       "discussions": "3",
       "tags": [
         "财政"
@@ -962,22 +820,170 @@
       "published_at": "2026-12-15T18:00:00+08:00"
     },
     {
-      "id": "40ad9d81ec5c",
-      "title": "国家统计局发布11月经济数据：中国经济大换心",
-      "summary": "国家统计局发布11月经济数据：中国经济大换心",
+      "id": "105201d3bd16",
+      "title": "经济学基础-第八章-经济增长",
+      "summary": "经济学基础-第八章-经济增长",
       "source": "B站",
       "platform_class": "platform-bilibili",
-      "author": "AI和宏观笔记",
-      "url": "http://www.bilibili.com/video/av117789595534966",
-      "time": "2026-12-15 17:26",
-      "heat": 127,
-      "discussions": "2",
+      "author": "笨重小飞象Applejuan",
+      "url": "http://www.bilibili.com/video/av557800064",
+      "time": "2022-09-07 14:39",
+      "heat": 316,
+      "discussions": "1",
       "tags": [
         "经济"
       ],
       "isHot": false,
-      "detail": "<p>国家统计局发布11月经济数据：中国经济大换心</p>",
-      "published_at": "2026-12-15T17:26:41+08:00"
+      "detail": "<p>经济学基础-第八章-经济增长</p>",
+      "published_at": "2022-09-07T14:39:37+08:00"
+    },
+    {
+      "id": "37488c571157",
+      "title": "「11月经济数据简评」：各项指标“全面转弱”且“不及预期”",
+      "summary": "-",
+      "source": "B站",
+      "platform_class": "platform-bilibili",
+      "author": "谷谷观影",
+      "url": "http://www.bilibili.com/video/av117793303305193",
+      "time": "2026-12-16 09:22",
+      "heat": 169,
+      "discussions": "1",
+      "tags": [
+        "经济"
+      ],
+      "isHot": false,
+      "detail": "<p>-</p>",
+      "published_at": "2026-12-16T09:22:39+08:00"
+    },
+    {
+      "id": "7052f0836481",
+      "title": "2026年11月经济数据快问快答！",
+      "summary": "2026年11月经济数据快问快答！",
+      "source": "B站",
+      "platform_class": "platform-bilibili",
+      "author": "国家统计局",
+      "url": "http://www.bilibili.com/video/av117793353636700",
+      "time": "2026-12-16 09:24",
+      "heat": 147,
+      "discussions": "3",
+      "tags": [
+        "经济"
+      ],
+      "isHot": false,
+      "detail": "<p>2026年11月经济数据快问快答！</p>",
+      "published_at": "2026-12-16T09:24:05+08:00"
+    },
+    {
+      "id": "81ce87e2ff56",
+      "title": "日本三季度实际GDP时隔一年再现负增长经济承压明显",
+      "summary": "据日本内阁府公布的数据显示，今年7月至9月期间的国内生产总值（GDP）修正值，在剔除物价变动影响后的实际值方面，较前三个月（环比）折合年率下降了0.8%。\n这一数据较此前公布的初值（-0.1%）有所下修，也标志着日本经济时隔一年再次出现负增长。\n反映最新统计结果后，代表新建住宅及房屋翻修规模的“住宅投资”降幅由初值的-1.1%进一步扩大至-1.5%。分析认为，市场对利率上升的担忧以及住宅价格高企等",
+      "source": "B站",
+      "platform_class": "platform-bilibili",
+      "author": "贯通日语",
+      "url": "http://www.bilibili.com/video/av117748642351603",
+      "time": "2026-12-08 11:52",
+      "heat": 145,
+      "discussions": "0",
+      "tags": [
+        "经济",
+        "GDP"
+      ],
+      "isHot": false,
+      "detail": "<p>据日本内阁府公布的数据显示，今年7月至9月期间的国内生产总值（GDP）修正值，在剔除物价变动影响后的实际值方面，较前三个月（环比）折合年率下降了0.8%。\n这一数据较此前公布的初值（-0.1%）有所下修，也标志着日本经济时隔一年再次出现负增长。\n反映最新统计结果后，代表新建住宅及房屋翻修规模的“住宅投资”降幅由初值的-1.1%进一步扩大至-1.5%。分析认为，市场对利率上升的担忧以及住宅价格高企等</p>",
+      "published_at": "2026-12-08T11:52:47+08:00"
+    },
+    {
+      "id": "5edd49f576aa",
+      "title": "经济学考研冲刺：70分钟速通宏观经济学全部重点简答题",
+      "summary": "经济学考研冲刺：70分钟速通宏观经济学全部重点简答题",
+      "source": "B站",
+      "platform_class": "platform-bilibili",
+      "author": "小融经济学与金融考研",
+      "url": "http://www.bilibili.com/video/av117779764152834",
+      "time": "2026-12-15 18:00",
+      "heat": 125,
+      "discussions": "1",
+      "tags": [
+        "宏观",
+        "经济"
+      ],
+      "isHot": false,
+      "detail": "<p>经济学考研冲刺：70分钟速通宏观经济学全部重点简答题</p>",
+      "published_at": "2026-12-15T18:00:00+08:00"
+    },
+    {
+      "id": "164c12d52674",
+      "title": "债务经济与GDP增长",
+      "summary": "【银行小土豆】债务经济与GDP增长。债务的促进作用具有两面性，当你获得他的好处的时候，他的副作用也可能在发酵#债务#GDP#经济#负债",
+      "source": "B站",
+      "platform_class": "platform-bilibili",
+      "author": "钱庄小土豆",
+      "url": "http://www.bilibili.com/video/av115579365102611",
+      "time": "2025-11-20 09:14",
+      "heat": 214,
+      "discussions": "5",
+      "tags": [
+        "经济",
+        "GDP"
+      ],
+      "isHot": false,
+      "detail": "<p>【银行小土豆】债务经济与GDP增长。债务的促进作用具有两面性，当你获得他的好处的时候，他的副作用也可能在发酵#债务#GDP#经济#负债</p>",
+      "published_at": "2025-11-20T09:14:27+08:00"
+    },
+    {
+      "id": "096a889acfeb",
+      "title": "11月经济数据简评：新动能领跑与需求分化",
+      "summary": "11月经济数据简评：新动能领跑与需求分化",
+      "source": "B站",
+      "platform_class": "platform-bilibili",
+      "author": "小题大讲",
+      "url": "http://www.bilibili.com/video/av117793487848249",
+      "time": "2026-12-16 10:00",
+      "heat": 101,
+      "discussions": "6",
+      "tags": [
+        "经济"
+      ],
+      "isHot": false,
+      "detail": "<p>11月经济数据简评：新动能领跑与需求分化</p>",
+      "published_at": "2026-12-16T10:00:28+08:00"
+    },
+    {
+      "id": "31714ae69ff6",
+      "title": "零基预算改革背景下财政预算评审路径与典型案例分享",
+      "summary": "零基预算改革背景下财政预算评审路径与典型案例分享",
+      "source": "B站",
+      "platform_class": "platform-bilibili",
+      "author": "财务伴侣",
+      "url": "http://www.bilibili.com/video/av114609541352642",
+      "time": "2025-06-02 02:43",
+      "heat": 159,
+      "discussions": "1",
+      "tags": [
+        "财政",
+        "预算"
+      ],
+      "isHot": false,
+      "detail": "<p>零基预算改革背景下财政预算评审路径与典型案例分享</p>",
+      "published_at": "2025-06-02T02:43:45+08:00"
+    },
+    {
+      "id": "d22518b3132c",
+      "title": "11月经济数据全解析！投资分化、消费节奏与信贷换挡，",
+      "summary": "11月经济数据全解析！投资分化、消费节奏与信贷换挡，",
+      "source": "B站",
+      "platform_class": "platform-bilibili",
+      "author": "小题大讲",
+      "url": "http://www.bilibili.com/video/av117791759861498",
+      "time": "2026-12-16 07:05",
+      "heat": 82,
+      "discussions": "5",
+      "tags": [
+        "经济"
+      ],
+      "isHot": false,
+      "detail": "<p>11月经济数据全解析！投资分化、消费节奏与信贷换挡，</p>",
+      "published_at": "2026-12-16T07:05:00+08:00"
     },
     {
       "id": "37a196833259",
@@ -999,6 +1005,24 @@
       "published_at": "2026-10-23T14:52:11+08:00"
     },
     {
+      "id": "742475f003cc",
+      "title": "野村（Nomura）最新观点更新：陆挺等解读中国 11 月经济增长再度走弱",
+      "summary": "野村（Nomura）最新观点更新：陆挺等解读中国 11 月经济增长再度走弱",
+      "source": "B站",
+      "platform_class": "platform-bilibili",
+      "author": "青青金融研报管家",
+      "url": "http://www.bilibili.com/video/av117789561980453",
+      "time": "2026-12-15 17:19",
+      "heat": 70,
+      "discussions": "0",
+      "tags": [
+        "经济"
+      ],
+      "isHot": false,
+      "detail": "<p>野村（Nomura）最新观点更新：陆挺等解读中国 11 月经济增长再度走弱</p>",
+      "published_at": "2026-12-15T17:19:00+08:00"
+    },
+    {
       "id": "3e7008775862",
       "title": "各地财政自给率【数据可视化】",
       "summary": "各地财政自给率【数据可视化】",
@@ -1017,6 +1041,24 @@
       "published_at": "2024-06-19T12:25:00+08:00"
     },
     {
+      "id": "93eb7c7082e2",
+      "title": "消费税改革来了！地方财政要翻盘？别被表象骗了，内需病根根本不在这",
+      "summary": "-",
+      "source": "B站",
+      "platform_class": "platform-bilibili",
+      "author": "迦南长老",
+      "url": "http://www.bilibili.com/video/av117792699323893",
+      "time": "2026-12-16 06:37",
+      "heat": 53,
+      "discussions": "1",
+      "tags": [
+        "财政"
+      ],
+      "isHot": false,
+      "detail": "<p>-</p>",
+      "published_at": "2026-12-16T06:37:10+08:00"
+    },
+    {
       "id": "46af2a2d7b11",
       "title": "湖南GDP被安徽超越764亿，第十这张椅子真有那么重要吗",
       "summary": "湖南GDP被安徽超越764亿，第十这张椅子真有那么重要吗",
@@ -1025,7 +1067,7 @@
       "author": "商业麻辣评",
       "url": "http://www.bilibili.com/video/av117726966186876",
       "time": "2026-12-05 11:00",
-      "heat": 53,
+      "heat": 57,
       "discussions": "0",
       "tags": [
         "GDP"
@@ -1033,6 +1075,24 @@
       "isHot": false,
       "detail": "<p>湖南GDP被安徽超越764亿，第十这张椅子真有那么重要吗</p>",
       "published_at": "2026-12-05T11:00:00+08:00"
+    },
+    {
+      "id": "2c269b62bfc3",
+      "title": "增速继续低迷？2026年全年长沙市GDP预测",
+      "summary": "第三期",
+      "source": "B站",
+      "platform_class": "platform-bilibili",
+      "author": "China-山东",
+      "url": "http://www.bilibili.com/video/av117733828075134",
+      "time": "2026-12-05 21:03",
+      "heat": 52,
+      "discussions": "2",
+      "tags": [
+        "GDP"
+      ],
+      "isHot": false,
+      "detail": "<p>第三期</p>",
+      "published_at": "2026-12-05T21:03:16+08:00"
     },
     {
       "id": "1a5babaa6893",
@@ -1053,96 +1113,23 @@
       "published_at": "2026-11-29T10:21:40+08:00"
     },
     {
-      "id": "2c269b62bfc3",
-      "title": "增速继续低迷？2026年全年长沙市GDP预测",
-      "summary": "第三期",
+      "id": "e95f3b7b64f8",
+      "title": "11月经济数据全面弱于预期：单月固投跌近20%、一线二手房全线转跌，为何政策选择留力明年一季度？",
+      "summary": "国家统计局公布 11 月宏观经济数据，出口与新质生产力维持韧性，但内需与地产下行斜率超出市场预期，政策重心已转向明年一季度开门红。\n\n- **出口与生产**：11 月美元计价出口同比 +30.2%，但规上工增回落至 +4.6%，主因 AI 产业链涨价与企业优先去库存\n- **消费社零**：11 月社零同比 +0.5%，限额以上社零大跌 4.4%，汽车类消费连续三月跌超 20%\n- **固定资产投资",
       "source": "B站",
       "platform_class": "platform-bilibili",
-      "author": "China-山东",
-      "url": "http://www.bilibili.com/video/av117733828075134",
-      "time": "2026-12-05 21:03",
-      "heat": 51,
-      "discussions": "2",
-      "tags": [
-        "GDP"
-      ],
-      "isHot": false,
-      "detail": "<p>第三期</p>",
-      "published_at": "2026-12-05T21:03:16+08:00"
-    },
-    {
-      "id": "742475f003cc",
-      "title": "野村（Nomura）最新观点更新：陆挺等解读中国 11 月经济增长再度走弱",
-      "summary": "野村（Nomura）最新观点更新：陆挺等解读中国 11 月经济增长再度走弱",
-      "source": "B站",
-      "platform_class": "platform-bilibili",
-      "author": "青青金融研报管家",
-      "url": "http://www.bilibili.com/video/av117789561980453",
-      "time": "2026-12-15 17:19",
-      "heat": 36,
+      "author": "合纵观察",
+      "url": "http://www.bilibili.com/video/av117792950983136",
+      "time": "2026-12-16 08:10",
+      "heat": 41,
       "discussions": "0",
       "tags": [
-        "经济"
-      ],
-      "isHot": false,
-      "detail": "<p>野村（Nomura）最新观点更新：陆挺等解读中国 11 月经济增长再度走弱</p>",
-      "published_at": "2026-12-15T17:19:00+08:00"
-    },
-    {
-      "id": "bfa915f06aca",
-      "title": "2026年前三季度安徽59县市财政收入排名",
-      "summary": "-",
-      "source": "B站",
-      "platform_class": "platform-bilibili",
-      "author": "九州数据",
-      "url": "http://www.bilibili.com/video/av117787464832905",
-      "time": "2026-12-15 08:23",
-      "heat": 30,
-      "discussions": "1",
-      "tags": [
-        "财政"
-      ],
-      "isHot": false,
-      "detail": "<p>-</p>",
-      "published_at": "2026-12-15T08:23:50+08:00"
-    },
-    {
-      "id": "a0d9eb628698",
-      "title": "【经济常识14-宏观经济政策1-财政政策】 | 四川事业单位公基核心",
-      "summary": "【经济常识14-宏观经济政策1-财政政策】 | 四川事业单位公基核心",
-      "source": "B站",
-      "platform_class": "platform-bilibili",
-      "author": "四川事考帮",
-      "url": "http://www.bilibili.com/video/av115432296027197",
-      "time": "2025-10-27 18:15",
-      "heat": 51,
-      "discussions": "0",
-      "tags": [
-        "财政",
         "宏观",
         "经济"
       ],
       "isHot": false,
-      "detail": "<p>【经济常识14-宏观经济政策1-财政政策】 | 四川事业单位公基核心</p>",
-      "published_at": "2025-10-27T18:15:00+08:00"
-    },
-    {
-      "id": "2c83af98b212",
-      "title": "GDP在增长，为什么你的钱包毫无反应？",
-      "summary": "-",
-      "source": "B站",
-      "platform_class": "platform-bilibili",
-      "author": "警卫员钟二牛",
-      "url": "http://www.bilibili.com/video/av117724936149455",
-      "time": "2026-12-04 07:24",
-      "heat": 31,
-      "discussions": "0",
-      "tags": [
-        "GDP"
-      ],
-      "isHot": false,
-      "detail": "<p>-</p>",
-      "published_at": "2026-12-04T07:24:10+08:00"
+      "detail": "<p>国家统计局公布 11 月宏观经济数据，出口与新质生产力维持韧性，但内需与地产下行斜率超出市场预期，政策重心已转向明年一季度开门红。\n\n- **出口与生产**：11 月美元计价出口同比 +30.2%，但规上工增回落至 +4.6%，主因 AI 产业链涨价与企业优先去库存\n- **消费社零**：11 月社零同比 +0.5%，限额以上社零大跌 4.4%，汽车类消费连续三月跌超 20%\n- **固定资产投资</p>",
+      "published_at": "2026-12-16T08:10:00+08:00"
     },
     {
       "id": "e9a1eede4579",
@@ -1153,7 +1140,7 @@
       "author": "羿文小飞老师",
       "url": "http://www.bilibili.com/video/av117698897906056",
       "time": "2026-11-29 17:11",
-      "heat": 33,
+      "heat": 35,
       "discussions": "0",
       "tags": [
         "宏观",
@@ -1183,25 +1170,6 @@
       "published_at": "2026-08-23T20:15:37+08:00"
     },
     {
-      "id": "85e41ce11542",
-      "title": "【宏观经济学 高鸿业版】第十九章 经济增长  第一二节 经济增长描述和事实+经济增长的决定因素",
-      "summary": "【宏观经济学 高鸿业版】第十九章 经济增长  第一二节 经济增长描述和事实+经济增长的决定因素",
-      "source": "B站",
-      "platform_class": "platform-bilibili",
-      "author": "经济倍镜",
-      "url": "http://www.bilibili.com/video/av117725909228101",
-      "time": "2026-12-04 11:36",
-      "heat": 25,
-      "discussions": "0",
-      "tags": [
-        "宏观",
-        "经济"
-      ],
-      "isHot": false,
-      "detail": "<p>【宏观经济学 高鸿业版】第十九章 经济增长  第一二节 经济增长描述和事实+经济增长的决定因素</p>",
-      "published_at": "2026-12-04T11:36:04+08:00"
-    },
-    {
       "id": "70431608db04",
       "title": "12月14日：人社部与财政部发布一条消息，明年开始实施，挺重要！",
       "summary": "12月14日：人社部与财政部发布一条消息，明年开始实施，挺重要！",
@@ -1210,7 +1178,7 @@
       "author": "悠然览风云",
       "url": "http://www.bilibili.com/video/av117782633055533",
       "time": "2026-12-14 11:54",
-      "heat": 21,
+      "heat": 22,
       "discussions": "0",
       "tags": [
         "财政"
@@ -1240,38 +1208,80 @@
       "published_at": "2026-12-12T07:00:00+08:00"
     },
     {
-      "id": "7eff0c6c0ebd",
-      "title": "房贷利率降到史低，可大家都在还钱｜11月金融数据里，那个没被看见的拐点",
-      "summary": "央行12月13日正式发布11月金融数据：新发放个人房贷利率3.08%，比一年前低92个基点，有记录以来的最低；可同一份数据里，住户贷款前10个月净减少1.46万亿（去年同期还是+7396亿），11月当月新增的2700亿里，3000亿是房贷类中长期贷款，短期消费贷反而少了370亿。\n\n这条视频只讲一件事：利率降到历史最低，普通人却从借钱变成了还钱——真正的拐点不在利率，在借钱的人。\n\n时间轴：\n00",
+      "id": "bf2273e74cd1",
+      "title": "2026年12月15日晚发布实盘分享，目前空头趋势依然没有结束",
+      "summary": "-",
       "source": "B站",
       "platform_class": "platform-bilibili",
-      "author": "小锅唠唠嗑",
-      "url": "http://www.bilibili.com/video/av117779814488289",
-      "time": "2026-12-14 08:02",
-      "heat": 16,
+      "author": "百万老迪",
+      "url": "http://www.bilibili.com/video/av117790786722447",
+      "time": "2026-12-15 22:31",
+      "heat": 17,
       "discussions": "0",
       "tags": [],
       "isHot": false,
-      "detail": "<p>央行12月13日正式发布11月金融数据：新发放个人房贷利率3.08%，比一年前低92个基点，有记录以来的最低；可同一份数据里，住户贷款前10个月净减少1.46万亿（去年同期还是+7396亿），11月当月新增的2700亿里，3000亿是房贷类中长期贷款，短期消费贷反而少了370亿。\n\n这条视频只讲一件事：利率降到历史最低，普通人却从借钱变成了还钱——真正的拐点不在利率，在借钱的人。\n\n时间轴：\n00</p>",
-      "published_at": "2026-12-14T08:02:00+08:00"
+      "detail": "<p>-</p>",
+      "published_at": "2026-12-15T22:31:01+08:00"
     },
     {
-      "id": "ce23b4861e6b",
-      "title": "11月经济数据+70城房价同日发布，一线房价同比由降转涨：工业+4.6%、高技术制造+18.3%、3D打印暴增75.3%，可社零只增0.5%、地产投资还在跌22",
-      "summary": "企稳是真的，但单边上涨还早。别太乐观也别太悲观——经济在转型，地产在筑底，过程会比较曲折。\n数据依据节目口播，未独立核验 · 非投资建议",
+      "id": "b1e14bed72a8",
+      "title": "XX市202X年度本级预算执行和其他财政收支的审计工作报告",
+      "summary": "XX市202X年度本级预算执行和其他财政收支的审计工作报告",
       "source": "B站",
       "platform_class": "platform-bilibili",
-      "author": "鲸舵财经",
-      "url": "http://www.bilibili.com/video/av117788102363994",
-      "time": "2026-12-15 11:05",
-      "heat": 11,
+      "author": "公文写作啊",
+      "url": "http://www.bilibili.com/video/av1550326420",
+      "time": "2024-02-08 12:31",
+      "heat": 28,
       "discussions": "0",
       "tags": [
-        "经济"
+        "财政",
+        "财政收支",
+        "预算"
       ],
       "isHot": false,
-      "detail": "<p>企稳是真的，但单边上涨还早。别太乐观也别太悲观——经济在转型，地产在筑底，过程会比较曲折。\n数据依据节目口播，未独立核验 · 非投资建议</p>",
-      "published_at": "2026-12-15T11:05:12+08:00"
+      "detail": "<p>XX市202X年度本级预算执行和其他财政收支的审计工作报告</p>",
+      "published_at": "2024-02-08T12:31:18+08:00"
+    },
+    {
+      "id": "aac4b0bd60eb",
+      "title": "2025年1-10月财政收支分析1124",
+      "summary": "2025年1-10月财政收支分析1124\n报告核心论点是中国财政结构正经历“总量扩张”向“质量整固”的微妙转向，其中一般公共预算收入的温和增长掩盖了税收与非税收入的剧烈结构性分化。报告重点剖析了个人所得税11.5%的异常增长，将其解读为经济“K型复苏”的税收镜像，即高技术与资本要素所有者财富加速积累，而同时国有土地出让收入加速下跌（-7.4%），宣告了“土地财政”时代的终结。",
+      "source": "B站",
+      "platform_class": "platform-bilibili",
+      "author": "呆猫移动",
+      "url": "http://www.bilibili.com/video/av115602702212006",
+      "time": "2025-11-24 12:10",
+      "heat": 24,
+      "discussions": "0",
+      "tags": [
+        "税收",
+        "财政",
+        "所得税"
+      ],
+      "isHot": false,
+      "detail": "<p>2025年1-10月财政收支分析1124\n报告核心论点是中国财政结构正经历“总量扩张”向“质量整固”的微妙转向，其中一般公共预算收入的温和增长掩盖了税收与非税收入的剧烈结构性分化。报告重点剖析了个人所得税11.5%的异常增长，将其解读为经济“K型复苏”的税收镜像，即高技术与资本要素所有者财富加速积累，而同时国有土地出让收入加速下跌（-7.4%），宣告了“土地财政”时代的终结。</p>",
+      "published_at": "2025-11-24T12:10:25+08:00"
+    },
+    {
+      "id": "f5c30f25643a",
+      "title": "大摩 2027 中国经济展望：明年只有加税没有财税改革 · GDP 看 4.4%，汇率 6.60，1.5-2 万亿结转资金对冲",
+      "summary": "摩根士丹利发布 2027 中国经济年度展望，核心判断「低通胀持续，2027 下半年才见缓慢修复」。对比高盛与瑞银，拆解三大核心分歧与「税收五问」：\n\n• 实际 GDP 预测 4.4%（三家最低），居民消费实际增速看 3.2%\n• 美元兑人民币明年底看 6.60，预计美联储 2028 年才开启降息\n• 广义财政赤字率继续收紧 0.5 个百分点，名义固投预测降 4%\n• 2026 年或留 1.5-2 ",
+      "source": "B站",
+      "platform_class": "platform-bilibili",
+      "author": "老王投资笔记",
+      "url": "http://www.bilibili.com/video/av117790837117352",
+      "time": "2026-12-16 07:00",
+      "heat": 13,
+      "discussions": "0",
+      "tags": [
+        "税收",
+        "财税",
+        "财政"
+      ],
+      "isHot": false,
+      "detail": "<p>摩根士丹利发布 2027 中国经济年度展望，核心判断「低通胀持续，2027 下半年才见缓慢修复」。对比高盛与瑞银，拆解三大核心分歧与「税收五问」：\n\n• 实际 GDP 预测 4.4%（三家最低），居民消费实际增速看 3.2%\n• 美元兑人民币明年底看 6.60，预计美联储 2028 年才开启降息\n• 广义财政赤字率继续收紧 0.5 个百分点，名义固投预测降 4%\n• 2026 年或留 1.5-2 </p>",
+      "published_at": "2026-12-16T07:00:00+08:00"
     },
     {
       "id": "a4dbf8188f7c",
@@ -1282,7 +1292,7 @@
       "author": "YouTube全球视野",
       "url": "http://www.bilibili.com/video/av117789209658125",
       "time": "2026-12-15 15:46",
-      "heat": 10,
+      "heat": 12,
       "discussions": "0",
       "tags": [
         "财政"
@@ -1290,6 +1300,41 @@
       "isHot": false,
       "detail": "<p>原频道：Peter Schiff 官方频道\n原视频更新于2026-12-14\n11月CPI同比3.7%，逼近美联储2%目标的两倍；点阵图暗示2026年全年只剩一次降息。希夫的核心判断：问题不在利率高低，而在财政赤字——联邦债务已超38万亿美元，年利息支出逼近军费规模，继续加息只会让财政雪上加霜。真正的出路是缩减开支、重建美元信用，而不是用紧缩给赤字续命。\n本期要点：\n00:00 开场：3分钟看懂本</p>",
       "published_at": "2026-12-15T15:46:33+08:00"
+    },
+    {
+      "id": "3224be328d69",
+      "title": "刚刚，重磅数据发布！美联储，加息大消息！",
+      "summary": "突发，重磅数据发布！\n美联储，加息大消息！",
+      "source": "B站",
+      "platform_class": "platform-bilibili",
+      "author": "bili_72594145",
+      "url": "http://www.bilibili.com/video/av117792967757502",
+      "time": "2026-12-16 07:44",
+      "heat": 11,
+      "discussions": "1",
+      "tags": [],
+      "isHot": false,
+      "detail": "<p>突发，重磅数据发布！\n美联储，加息大消息！</p>",
+      "published_at": "2026-12-16T07:44:20+08:00"
+    },
+    {
+      "id": "fb898d9d3bb6",
+      "title": "CMF宏观经济热点问题研讨会：货币政策精准发力提振内需",
+      "summary": "2026年12月12日，中国宏观经济论坛（CMF）第126期宏观经济热点问题研讨会以“货币政策精准发力提振内需”为主题在线上举行。",
+      "source": "B站",
+      "platform_class": "platform-bilibili",
+      "author": "六翼长老",
+      "url": "http://www.bilibili.com/video/av117789478159569",
+      "time": "2026-12-15 17:09",
+      "heat": 11,
+      "discussions": "0",
+      "tags": [
+        "宏观",
+        "经济"
+      ],
+      "isHot": false,
+      "detail": "<p>2026年12月12日，中国宏观经济论坛（CMF）第126期宏观经济热点问题研讨会以“货币政策精准发力提振内需”为主题在线上举行。</p>",
+      "published_at": "2026-12-15T17:09:44+08:00"
     },
     {
       "id": "d49d6d522e08",
@@ -1300,7 +1345,7 @@
       "author": "大河财立方",
       "url": "http://www.bilibili.com/video/av117789109065914",
       "time": "2026-12-15 15:26",
-      "heat": 8,
+      "heat": 11,
       "discussions": "0",
       "tags": [
         "经济"
@@ -1308,38 +1353,6 @@
       "isHot": false,
       "detail": "<p>消费旺、粮食增产、外贸展韧性——11月经济数据最新发布 （大河财立方记者王宁宁/北京报道  吴彤彤/剪辑)</p>",
       "published_at": "2026-12-15T15:26:46+08:00"
-    },
-    {
-      "id": "7d90d5ac394f",
-      "title": "excel银行流水收入支出 借方金额贷方金额查",
-      "summary": "excel银行流水收入支出 借方金额贷方金额查",
-      "source": "B站",
-      "platform_class": "platform-bilibili",
-      "author": "陈西表格",
-      "url": "http://www.bilibili.com/video/av117711128495496",
-      "time": "2026-12-01 20:50",
-      "heat": 8,
-      "discussions": "1",
-      "tags": [],
-      "isHot": false,
-      "detail": "<p>excel银行流水收入支出 借方金额贷方金额查</p>",
-      "published_at": "2026-12-01T20:50:54+08:00"
-    },
-    {
-      "id": "e12a52bbaf8b",
-      "title": "政策温和换挡 准通缩压力重现",
-      "summary": "政策温和换挡 准通缩压力重现",
-      "source": "B站",
-      "platform_class": "platform-bilibili",
-      "author": "汪侠向阳飞",
-      "url": "http://www.bilibili.com/video/av117783438431672",
-      "time": "2026-12-15 11:40",
-      "heat": 6,
-      "discussions": "0",
-      "tags": [],
-      "isHot": false,
-      "detail": "<p>政策温和换挡 准通缩压力重现</p>",
-      "published_at": "2026-12-15T11:40:00+08:00"
     },
     {
       "id": "36885e0d28f5",
@@ -1362,54 +1375,60 @@
       "published_at": "2026-12-03T20:15:00+08:00"
     },
     {
-      "id": "21f3998226b2",
-      "title": "达利欧说世界秩序崩塌、巴菲特攥3820亿美元、李嘉诚卖英国电网——真相比「快跑囤现金」复杂得多：达利欧从没说过2026像1936，现金被他称为最确定的糟糕投资，",
-      "summary": "🧭 普通人真正有用的 旧的确定性确实在消失，但不等于下周就是末日。世界从规则主导转向实力博弈是个很长的过程，中间是高波动、结构分化，不是一次性崩盘。把仓位调到能扛长期震荡的样子：留够安全垫、配一部分抗通胀资产、重心放在有真实盈利支撑的地方。\n别被标题吓到，也别被口号骗到。看懂大佬换了什么筹码，比看他们跑了没有重要得多。",
-      "source": "B站",
-      "platform_class": "platform-bilibili",
-      "author": "鲸舵财经",
-      "url": "http://www.bilibili.com/video/av117790014965477",
-      "time": "2026-12-15 19:16",
-      "heat": 4,
-      "discussions": "0",
-      "tags": [],
-      "isHot": false,
-      "detail": "<p>🧭 普通人真正有用的 旧的确定性确实在消失，但不等于下周就是末日。世界从规则主导转向实力博弈是个很长的过程，中间是高波动、结构分化，不是一次性崩盘。把仓位调到能扛长期震荡的样子：留够安全垫、配一部分抗通胀资产、重心放在有真实盈利支撑的地方。\n别被标题吓到，也别被口号骗到。看懂大佬换了什么筹码，比看他们跑了没有重要得多。</p>",
-      "published_at": "2026-12-15T19:16:01+08:00"
-    },
-    {
-      "id": "7342e96210e1",
-      "title": "合肥GDP增速全国第1消费增速倒数第8产业升级后的新难题出现",
+      "id": "1e51be3678b4",
+      "title": "宏观经济学串讲｜宏观经济政策",
       "summary": "-",
       "source": "B站",
       "platform_class": "platform-bilibili",
-      "author": "阿荣说财经",
-      "url": "http://www.bilibili.com/video/av117754380224877",
-      "time": "2026-12-09 12:11",
-      "heat": 4,
+      "author": "铁姐经济学讲解",
+      "url": "http://www.bilibili.com/video/av117771274820094",
+      "time": "2026-12-12 11:55",
+      "heat": 5,
       "discussions": "0",
       "tags": [
-        "GDP"
+        "宏观",
+        "经济"
       ],
       "isHot": false,
       "detail": "<p>-</p>",
-      "published_at": "2026-12-09T12:11:27+08:00"
+      "published_at": "2026-12-12T11:55:21+08:00"
     },
     {
-      "id": "4faca1c4f9c8",
-      "title": "我开发了一套AI数据分析平台，上传Excel就能自动分析、生成图表和报告！",
-      "summary": "最近自己开发了一套 AI 智能数据分析平台——数析智能（DataPilot AI）。\n希望让不懂编程、不熟悉复杂数据分析工具的人，也能轻松完成专业的数据分析工作。\n上传一份 Excel 表格，就可以实现：\n🔹 自动识别数据结构与数据清洗\n🔹 一键智能分析与自然语言提问\n🔹 多维数据统计与可视化图表\n🔹 异常数据检测与业务洞察\n🔹 自定义数据驾驶舱\n🔹 自动生成专业分析报告\n🔹 支持 Word、Ex",
+      "id": "22dfef596080",
+      "title": "3.1经济增长和经济发展（2）",
+      "summary": "转载重庆工商大学自考网",
       "source": "B站",
       "platform_class": "platform-bilibili",
-      "author": "界面开发研究所",
-      "url": "http://www.bilibili.com/video/av117788907674237",
-      "time": "2026-12-15 14:31",
+      "author": "野生自学",
+      "url": "http://www.bilibili.com/video/av117725573808413",
+      "time": "2026-12-04 10:05",
+      "heat": 4,
+      "discussions": "0",
+      "tags": [
+        "经济"
+      ],
+      "isHot": false,
+      "detail": "<p>转载重庆工商大学自考网</p>",
+      "published_at": "2026-12-04T10:05:06+08:00"
+    },
+    {
+      "id": "f88852491e05",
+      "title": "11月经济数据解读：内需下行加快，政策留力明年一季度 · 固投单月跌近20%，一线二手房全线转跌",
+      "summary": "国家统计局公布 11 月宏观经济数据，出口与新质生产力维持韧性，内需与地产下行斜率偏弱，政策重心转向明年一季度开门红。\n\n• 出口与生产：11 月出口同比 +30.2%，规上工增 +4.6%，受 AI 涨价与去库存影响\n• 消费社零：11 月社零 +0.5%，限额以上大跌 4.4%，汽车消费连跌三月超 20%\n• 固定资产投资：1-11 月累计 -8.9%，民间投资 -12.1%，新质生产力方向高",
+      "source": "B站",
+      "platform_class": "platform-bilibili",
+      "author": "老王投资笔记",
+      "url": "http://www.bilibili.com/video/av117793085201693",
+      "time": "2026-12-16 11:30",
       "heat": 2,
       "discussions": "0",
-      "tags": [],
+      "tags": [
+        "宏观",
+        "经济"
+      ],
       "isHot": false,
-      "detail": "<p>最近自己开发了一套 AI 智能数据分析平台——数析智能（DataPilot AI）。\n希望让不懂编程、不熟悉复杂数据分析工具的人，也能轻松完成专业的数据分析工作。\n上传一份 Excel 表格，就可以实现：\n🔹 自动识别数据结构与数据清洗\n🔹 一键智能分析与自然语言提问\n🔹 多维数据统计与可视化图表\n🔹 异常数据检测与业务洞察\n🔹 自定义数据驾驶舱\n🔹 自动生成专业分析报告\n🔹 支持 Word、Ex</p>",
-      "published_at": "2026-12-15T14:31:40+08:00"
+      "detail": "<p>国家统计局公布 11 月宏观经济数据，出口与新质生产力维持韧性，内需与地产下行斜率偏弱，政策重心转向明年一季度开门红。\n\n• 出口与生产：11 月出口同比 +30.2%，规上工增 +4.6%，受 AI 涨价与去库存影响\n• 消费社零：11 月社零 +0.5%，限额以上大跌 4.4%，汽车消费连跌三月超 20%\n• 固定资产投资：1-11 月累计 -8.9%，民间投资 -12.1%，新质生产力方向高</p>",
+      "published_at": "2026-12-16T11:30:00+08:00"
     },
     {
       "id": "ed81596a45fb",
